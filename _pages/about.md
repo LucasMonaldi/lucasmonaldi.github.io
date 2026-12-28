@@ -9,7 +9,7 @@ redirect_from:
 
 # About Me
 
-I am an Aeronautical Engineer with a Master of Engineering Sciences from the National University of Córdoba (UNC, Argentina). I defended my PhD thesis in Engineering Sciences at the same university on October 16, 2026 (degree pending issuance). My research focuses on the computational modeling of external blast loads on fuel storage tanks and industrial complexes. I am highly motivated, enjoy teamwork, and thrive in projects that push the boundaries of current numerical simulation.
+I am an Aeronautical Engineer with an M.Sc. in Engineering Sciences from the National University of Córdoba (UNC, Argentina), where I defended my PhD thesis in Engineering Sciences in October 2026 (degree pending issuance). My research focuses on the computational modeling of external blast loads on fuel storage tanks and industrial complexes. Using OpenFOAM (rhoCentralFoam), I calibrated a methodology that predicts explosion-induced loads without detailed chemistry modeling, making large-scale simulations affordable. I also teach Fluid Mechanics at UNC and work as an independent consultant in CFD and structural analysis.
 
 ### CFD & PhD
 My doctoral thesis, *Computational modeling of external blast loads on fuel storage tanks and industrial complexes* (in Spanish), is [available in the UNC repository](https://rdu.unc.edu.ar/items/69792c24-ac40-478f-bded-43c493a1a2b6). It was carried out with a CONICET doctoral fellowship (2021–2027). My [Master's thesis](http://hdl.handle.net/11086/560077) is also available.
