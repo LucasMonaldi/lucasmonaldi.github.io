@@ -3,7 +3,7 @@ title: "Desarrollo de inestabilidades en explosiones en recintos cerrados"
 collection: publications
 type: conference
 permalink: /publication/conference/2024-10-16-argencon-instabilities
-date: 2024-10-16
+date: 2024-09-18
 venue: 'IEEE Biennial Congress of Argentina (ARGENCON)'
 paperurl: 'https://ieeexplore.ieee.org/document/10735940'
 ---

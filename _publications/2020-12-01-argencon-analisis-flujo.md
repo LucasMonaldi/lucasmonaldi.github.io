@@ -8,7 +8,7 @@ venue: 'IEEE Biennial Congress of Argentina (ARGENCON), 2020'
 paperurl: 'https://ieeexplore.ieee.org/document/9505368'
 ---
 
-*English title: Numerical simulation of transonic flow around an airfoil*
+*English title: Flow analysis around a diamond airfoil in supersonic regime using ANSYS Fluent*
 
 Presented at **IEEE - ARGENCON 2020**.
 

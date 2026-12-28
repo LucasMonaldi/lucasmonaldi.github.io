@@ -1,32 +1,32 @@
 ---
-title: "Diplomatura Aprender a Enseñar"
+title: "Diplomatura Aprender a Enseñar Distinto"
 collection: teaching
-type: "Grado"
+type: "Formación docente"
 permalink: /teaching/2026-03-20-diplo-aprender-ense
-venue: "Facultad de Ciencias Exactas, Físicas y Naturales, UNC"
+venue: "Universidad Nacional de Córdoba"
 date: 2026-03-20
 location: "Córdoba, Argentina"
 ---
-Diplomatura Aprender a Enseñar - Universidad Nacional de Córdoba 2025-2026
+Diplomatura Aprender a Enseñar Distinto - Universidad Nacional de Córdoba 2025-2026
 
 ## ¿Por qué?
 
-En 2025, bajo iniciativa de [Mauro Maza](https://www.linkedin.com/in/mauro-maza-15139746/) (encargado de [Estructuras Isostáticas](https://lucasmonaldi.github.io/teaching/2024-06-01-estructuras-isostaticas)) y [Luis Soria](https://www.linkedin.com/in/luis-mario-soria-castro-583b8816/) (encargado de [Mecánica de Fluidos](https://github.com/LucasMonaldi/lucasmonaldi.github.io/tree/master/_teaching)), decidimos iniciar la [Diplomatura Aprender a Enseñar Distinto](https://formacion.saa.unc.edu.ar/aprender-a-ensenar-distinto/) organizada por la Secretaría Académica de la UNC que completamos en Marzo 2026 con participación en el [Foro Desafíos de la Educación Superior](https://eventos.academicas.unc.edu.ar/). La idea surgió de pensar nuevas estrategias de enseñanza que nos permitan, en la medida de lo posible, innovar nuestro trabajo dentro del aula. Nos entusiasmó los 4 cursos obligatorios de la materia que describo brevemente a continuación. La experiencia fue tremendamente enriquecedora y una oportunidad de aprender más sobre profesionales dedicadas a la docencia Universitaria. El cursado, aunque virtual, fue con docentes de otras profesiones (¡no solo ingenieros/as!) ya sea de exclusiva dedicación a la Universidad o aquellos que también ejercen en su ámbito profesional. Escuchar sus ideas tan innovadoras, con otros puntos de vista, fue un aprendizaje muy interesante para repensar y enriquecer nuestra práctica en el aula. Aprender a enseñar, comunicar, explicar y compartir considero fundamental en el desarrollo profesional de cualquier ingeniero/a. 
+En 2025, bajo iniciativa de [Mauro Maza](https://www.linkedin.com/in/mauro-maza-15139746/) (encargado de [Estructuras Isostáticas](https://lucasmonaldi.github.io/teaching/2024-06-01-estructuras-isostaticas)) y [Luis Soria](https://www.linkedin.com/in/luis-mario-soria-castro-583b8816/) (encargado de [Mecánica de Fluidos](https://lucasmonaldi.github.io/teaching/2023-01-01-mecanica-de-fluidos)), decidimos iniciar la [Diplomatura Aprender a Enseñar Distinto](https://formacion.saa.unc.edu.ar/aprender-a-ensenar-distinto/) organizada por la Secretaría Académica de la UNC que completamos en Marzo 2026 con participación en el [Foro Desafíos de la Educación Superior](https://eventos.academicas.unc.edu.ar/). La idea surgió de pensar nuevas estrategias de enseñanza que nos permitan, en la medida de lo posible, innovar nuestro trabajo dentro del aula. Nos entusiasmó los 4 cursos obligatorios de la materia que describo brevemente a continuación. La experiencia fue tremendamente enriquecedora y una oportunidad de aprender más sobre profesionales dedicadas a la docencia Universitaria. El cursado, aunque virtual, fue con docentes de otras profesiones (¡no solo ingenieros/as!) ya sea de exclusiva dedicación a la Universidad o aquellos que también ejercen en su ámbito profesional. Escuchar sus ideas tan innovadoras, con otros puntos de vista, fue un aprendizaje muy interesante para repensar y enriquecer nuestra práctica en el aula. Aprender a enseñar, comunicar, explicar y compartir considero fundamental en el desarrollo profesional de cualquier ingeniero/a. 
 
 Entiendo que la diplomatura seguirá con su cursado y si a alguien le resulta interesante, no dude en escribirme (lucas.monaldi@unc.edu.ar). Las clases están grabadas y compartidas en el canal de [Youtube de la Secretaría de Asuntos Académicos UNC](https://www.youtube.com/watch?v=4NJtS6-oMFw).
 
 ## Muy breve sobre cada curso
 
-* **CURSO 1: PLANIFICAR DESAFIANDO LÓGICAS.** Discutimos estrategias de planificación de la enseñanza (son muchas y muy variadas!) y evaluaciones. Muy enriquecedor fue conocer con mayor profundidad el sistema de rúbricas para evaluaciones. Tanto este cuirso como el siguiente estuvo liderado por [Rebeca Anijovich](https://www.linkedin.com/in/rebeca-anijovich-07908324/) y Graciela Cappelletti.
+* **CURSO 1: PLANIFICAR DESAFIANDO LÓGICAS.** Discutimos estrategias de planificación de la enseñanza (son muchas y muy variadas!) y evaluaciones. Muy enriquecedor fue conocer con mayor profundidad el sistema de rúbricas para evaluaciones. Tanto este curso como el siguiente estuvo liderado por [Rebeca Anijovich](https://www.linkedin.com/in/rebeca-anijovich-07908324/) y Graciela Cappelletti.
 
-* **CURSO 2. DISEÑAR LA ENSEÑANZA.** Aprendimos metodologías activas de enseñanza como los casos, proyectos o simulaciones. Si bien como ingenieros puede que el aprendizaje utilizando casos o proyectos parezca intuitivo, en este curso formalizamos aún más estas estrategias dandole un marco didáctico mucho más completo.
+* **CURSO 2. DISEÑAR LA ENSEÑANZA.** Aprendimos metodologías activas de enseñanza como los casos, proyectos o simulaciones. Si bien como ingenieros puede que el aprendizaje utilizando casos o proyectos parezca intuitivo, en este curso formalizamos aún más estas estrategias dándole un marco didáctico mucho más completo.
 
 * **CURSO 3: LOS DESAFÍOS DE LA IAG EN LA ENSEÑANZA UNIVERSITARIA.** Probablemente de lo que menos se sabe y más se usa hoy en día. [Mariana Ferrarelli](https://www.linkedin.com/in/mariana-ferrarelli/) nos dió un marco sobre la IA en la enseñanza mostrando aplicaciones y herramientas. Discutimos sobre diseños de consignas y materiales didácticos con apoyo de la IA, como así también pautas para evaluar en tiempos de IA.
 
 * **CURSO 4: ENSEÑAR EN ESCENARIOS HÍBRIDOS. FORMATOS COMBINADOS EN LA UNIVERSIDAD.** El curso nos permitió pensar a las clases como algo más al encuentro en el aula y entender que el aprendizaje es híbrido. La planificación debe pensarse en virtualidad+presencialidad de manera que se valorice más el encuentro presencial en el aula, mientras los estudiantes complementan (guiados por los docentes) su aprendizaje fuera del aula.
 
 
-Comparto a continuación la reflexión final redactada para el trabjo final de la Diplomatura, que consistió en diseñar un proyecto integranddo todos los conocimientos de la diplomatura.
+Comparto a continuación la reflexión final redactada para el trabajo final de la Diplomatura, que consistió en diseñar un proyecto integrando todos los conocimientos de la diplomatura.
 
 # Reflexiones acerca de la experimentación (realizada o proyectada)
 

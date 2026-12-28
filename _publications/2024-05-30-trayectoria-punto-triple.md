@@ -22,7 +22,7 @@ We simulated a sudden energy release generating a cylindrical shock wave. As thi
 * **Physical Deviations:** We noted that as the wave progresses ($x > 3.5$ m), numerical results begin to deviate from simplified theories. This highlights why high-fidelity CFD is essential for real-world safety assessments where simple formulas might fall short.
 
 **Why it matters:**
-Predicting the triple point's height allows engineers to determine how high a structure must be to be hit by the maximum pressure zone of a blast. This paper completes my series of validations on shock wave physics.
+Predicting the triple point's height allows engineers to determine how high a structure must be to be hit by the maximum pressure zone of a blast. This paper is part of my series of validations on shock wave physics.
 
 ![Triple Point Trajectory]({{ base_path }}/images/paper_trayectoria.jpg)
 *Figure: Triple Point trajectory in Schlieren images. The incident and reflected shock waves, the Mach stem, and the contact discontinuity are also observed.*

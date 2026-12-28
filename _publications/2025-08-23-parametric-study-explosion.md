@@ -9,7 +9,7 @@ venue: 'Process Safety and Environmental Protection'
 # slidesurl: 'https://academicpages.github.io/files/slides1.pdf'
 paperurl: 'https://www.sciencedirect.com/science/article/abs/pii/S0957582025010493'
 # bibtexurl: 'bibtexurl: 'https://academicpages.github.io/files/bibtex1.bib'
-citation: 'Monaldi, L., Marcantoni, L. F. G., & Elaskar, S. A. (2025). Parametric study of explosion height effects on blast loading characteristics for cylindrical storage tanks using cfd. Process Safety and Environmental Protection, 107782.'
+citation: 'Monaldi, L., Marcantoni, L. F. G., & Elaskar, S. A. (2025). Parametric study of explosion height effects on blast loading characteristics for cylindrical storage tanks using cfd. Process Safety and Environmental Protection, 203, 107782. https://doi.org/10.1016/j.psep.2025.107782'
 ---
 ### The problem...
 

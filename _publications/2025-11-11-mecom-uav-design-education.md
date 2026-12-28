@@ -5,7 +5,7 @@ type: conference
 permalink: /publication/conference/2025-11-11-mecom-uav-design-education
 date: 2025-11-11
 venue: 'XLI Congress on Numerical Methods and their Applications (MECOM 2025)'
-paperurl: ' https://doi.org/10.70567/mc.v42.ocsid8516 '
+paperurl: 'https://doi.org/10.70567/mc.v42.ocsid8516'
 ---
 
 *English title: Experiences in the use of numerical methods and simulation for the design of an unmanned aerial vehicle in educational instances*
