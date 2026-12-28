@@ -7,14 +7,14 @@ excerpt: 'A comprehensive validation of the KNP scheme in OpenFOAM for predictin
 date: 2022-10-01
 venue: 'Symmetry'
 paperurl: 'https://www.mdpi.com/2073-8994/14/10/2048'
-citation: 'Monaldi, L., Marcantoni, L. G., & Elaskar, S. (2022). OpenFOAM™ Simulation of the Shock Wave Reflection in Unsteady Flow. Symmetry, 14(10), 2048.'
+citation: 'Monaldi, L., Marcantoni, L. G., & Elaskar, S. (2022). OpenFOAM™ Simulation of the Shock Wave Reflection in Unsteady Flow. Symmetry, 14(10), 2048. https://doi.org/10.3390/sym14102048'
 ---
 ### The physics of shock wave reflections
 
 One of the hardest things to simulate in high-speed aerodynamics is how shock waves reflect when they hit a surface. If the math is slightly off, the entire pressure distribution fails. In this paper, we put the **KNP scheme** (within the rhoCentralFoam solver) to the test.
 
 **What did we do?**
-We simulated a shock wave traveling through a channel and hitting a wedge. This creates complex patterns: **Regular Reflection (RR)** and **Stochastic/Mach Reflection (MR)**. We compared the numerical results against the classic "Three-Shock Theory" to see if the software could really capture the physics.
+We simulated a shock wave traveling through a channel and hitting a wedge. This creates complex patterns: **Regular Reflection (RR)** and **Mach Reflection (MR)**. We compared the numerical results against the classic "Three-Shock Theory" to see if the software could really capture the physics.
 
 **Key Findings:**
 * The solver accurately predicted the transition between reflection types, which is critical for aerospace design.
@@ -22,7 +22,7 @@ We simulated a shock wave traveling through a channel and hitting a wedge. This 
 
  **Why it matters:**
 
-This paper serves as the **scientific backbone** that validates the tools I use in my current PhD research on blast loads and their interaction with solid surfaces.
+This paper serves as the **scientific backbone** that validates the tools I use in my PhD research on blast loads and their interaction with solid surfaces.
 
 
 ![Shock Wave Reflection Patterns]({{ base_path }}/images/paper_symmetry_1.png)

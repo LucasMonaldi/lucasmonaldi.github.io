@@ -3,7 +3,7 @@ title: "Análisis numérico de la reflexión de ondas de choque en paredes recta
 collection: publications
 type: conference
 permalink: /publication/conference/2025-maci-shock-reflection-walls
-date: 2025-05-01
+date: 2025-05-12
 venue: 'Congreso de Matemática Aplicada, Computacional e Industrial (MACI)'
 paperurl: 'https://www.researchgate.net/publication/395098853_ANALISIS_NUMERICO_DE_LA_REFLEXION_DE_ONDAS_DE_CHOQUE_EN_PAREDES_RECTAS'
 ---

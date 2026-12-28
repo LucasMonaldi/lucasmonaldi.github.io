@@ -5,7 +5,7 @@ type: conference
 permalink: /publication/conference/2025-11-11-mecom-tank-validation
 date: 2025-11-11
 venue: 'XLI Congress on Numerical Methods and their Applications (MECOM 2025)'
-paperurl: ' https://doi.org/10.70567/mc.v42.ocsid8336 '
+paperurl: 'https://doi.org/10.70567/mc.v42.ocsid8336'
 ---
 
 *English title: Validation of the rhoCentralFoam solver for predicting loads on fuel storage tanks from explosions*

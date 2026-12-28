@@ -3,7 +3,7 @@ title: "Estructura inicial de ondas en un blast tube"
 collection: publications
 type: conference
 permalink: /publication/conference/2024-10-16-argencon-initial-wave-strcture
-date: 2024-10-16
+date: 2024-09-18
 venue: 'IEEE Biennial Congress of Argentina (ARGENCON)'
 paperurl: 'https://ieeexplore.ieee.org/document/10735984'
 ---
