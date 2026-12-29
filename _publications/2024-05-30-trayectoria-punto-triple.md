@@ -2,6 +2,7 @@
 title: "Trayectoria del punto triple de una reflexión de onda de choque inestacionaria sobre pared recta"
 collection: publications
 type: journal
+idioma: es
 permalink: /publication/journal/2024-05-30-trayectoria-punto-triple
 excerpt: 'A numerical study on the evolution of the triple point in unsteady Mach reflections, validated against experimental and theoretical data.'
 date: 2024-05-30

@@ -25,7 +25,7 @@ collections:
 
 defaults:
   - scope: {path: "", type: publications}
-    values: {layout: publicacion, lang: en, seccion: publicaciones, traduccion: /publicaciones/}
+    values: {layout: publicacion, lang: es, seccion: publicaciones, traduccion: /en/publications/}
   - scope: {path: "", type: teaching}
     values: {layout: nota, lang: es, seccion: docencia, traduccion: /en/teaching/}
 

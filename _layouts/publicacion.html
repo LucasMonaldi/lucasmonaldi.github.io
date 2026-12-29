@@ -1,11 +1,14 @@
 ---
 layout: base
 ---
+{%- assign titulo_en_espanol = false %}{% if page.type == "conference" or page.idioma == "es" %}{% assign titulo_en_espanol = true %}{% endif -%}
 <article class="lectura">
-<p><a class="ir" href="{{ '/en/publications/' | relative_url }}">Back to publications</a></p>
-<h1{% if page.type == "conference" %} lang="es"{% endif %}>{{ page.title }}</h1>
-<p class="chico">{{ page.venue }}, {{ page.date | date: "%Y" }}</p>
-{% if page.paperurl %}<p><a class="boton rojo" href="{{ page.paperurl }}">{% if page.type == "preprint" %}Read the preprint{% else %}Go to the paper{% endif %}</a></p>{% endif %}
+<p><a class="ir" href="{{ '/publicaciones/' | relative_url }}">Volver a publicaciones</a></p>
+<h1 lang="{% if titulo_en_espanol %}es{% else %}en{% endif %}">{{ page.title }}</h1>
+<p class="chico">{{ page.venue_es | default: page.venue }}, {{ page.date | date: "%Y" }}. Resumen en inglés.</p>
+{% if page.paperurl %}<p><a class="boton rojo" href="{{ page.paperurl }}">{% if page.type == "preprint" %}Leer el preprint{% else %}Ir al trabajo{% endif %}</a></p>{% endif %}
+<div class="resumen" lang="en">
 {{ content }}
-{% if page.citation %}<p class="cita"><strong>Citation.</strong> {{ page.citation }}</p>{% endif %}
+</div>
+{% if page.citation %}<p class="cita"><strong>Cita.</strong> {{ page.citation }}</p>{% endif %}
 </article>
