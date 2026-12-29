@@ -3,35 +3,36 @@ title: "OpenFOAM<sup>TM</sup> Simulation of the Shock Wave Reflection in Unstead
 collection: publications
 type: journal
 permalink: /publication/journal/2022-10-01-shock-reflection-openfoam
-excerpt: 'A comprehensive validation of the KNP scheme in OpenFOAM for predicting regular and Mach shock reflections in unsteady flows.'
+excerpt: 'Validación del esquema KNP de OpenFOAM para predecir reflexiones regulares y de Mach en flujos inestacionarios.'
 date: 2022-10-01
 venue: 'Symmetry'
 paperurl: 'https://www.mdpi.com/2073-8994/14/10/2048'
 citation: 'Monaldi, L., Marcantoni, L. G., & Elaskar, S. (2022). OpenFOAM™ Simulation of the Shock Wave Reflection in Unsteady Flow. Symmetry, 14(10), 2048. https://doi.org/10.3390/sym14102048'
 ---
-### The physics of shock wave reflections
 
-One of the hardest things to simulate in high-speed aerodynamics is how shock waves reflect when they hit a surface. If the math is slightly off, the entire pressure distribution fails. In this paper, we put the **KNP scheme** (within the rhoCentralFoam solver) to the test.
+### La física de las reflexiones de ondas de choque
 
-**What did we do?**
-We simulated a shock wave traveling through a channel and hitting a wedge. This creates complex patterns: **Regular Reflection (RR)** and **Mach Reflection (MR)**. We compared the numerical results against the classic "Three-Shock Theory" to see if the software could really capture the physics.
+Una de las cosas más difíciles de simular en aerodinámica de alta velocidad es cómo se refleja una onda de choque al llegar a una superficie. Si el cálculo se desvía un poco, falla toda la distribución de presión. En este artículo pusimos a prueba el **esquema KNP**, incluido en el solver rhoCentralFoam.
 
-**Key Findings:**
-* The solver accurately predicted the transition between reflection types, which is critical for aerospace design.
-* We confirmed that the numerical method maintains physical symmetry and handles the "triple point" (where three shock waves meet) without artificial oscillations.
+**¿Qué hicimos?**
 
- **Why it matters:**
+Simulamos una onda de choque que viaja por un canal y llega a una cuña. Eso genera patrones complejos: **reflexión regular (RR)** y **reflexión de Mach (MR)**. Comparamos los resultados numéricos con la teoría clásica de los tres choques para ver si el software podía capturar la física.
 
-This paper serves as the **scientific backbone** that validates the tools I use in my PhD research on blast loads and their interaction with solid surfaces.
+**Resultados principales**
 
+* El solver predijo con precisión la transición entre tipos de reflexión, algo crítico para el diseño aeroespacial.
+* Confirmamos que el método numérico mantiene la simetría física y resuelve el punto triple (donde se encuentran tres ondas de choque) sin oscilaciones artificiales.
 
-![Numerical schlieren images of the shock reflection](/images/paper_symmetry_2.jpg)
+**Por qué importa**
 
-*Figure: Wave structure obtained as numerical schlieren images. In this case we observed the incident shock, the reflected one, the Mach stem and the contact discontinuity.*
+Este artículo valida las herramientas que uso en mi investigación doctoral sobre cargas por explosiones y su interacción con superficies sólidas.
 
+![Imágenes schlieren numéricas de la reflexión de la onda de choque](/images/paper_symmetry_2.jpg)
 
-![Diagram of a transitional Mach reflection](/images/paper_symmetry_1.png)
+*Figura: estructura de ondas en imágenes schlieren numéricas. Se observan el choque incidente, el reflejado, el tallo de Mach y la discontinuidad de contacto.*
 
-*Figure:  Case of pseudo-steady transitional Mach-reflection. The position of the reflection point R, the triple point T and the second triple point T’ is shown. Adapted from Ben-Dor (2007).* 
+![Esquema de una reflexión de Mach de transición](/images/paper_symmetry_1.png)
 
-**Paper available**. Please contact me if you are interested: [lucas.monaldi@unc.edu.ar](mailto:lucas.monaldi@unc.edu.ar)
+*Figura: caso de reflexión de Mach de transición pseudoestacionaria. Se muestran el punto de reflexión R, el punto triple T y el segundo punto triple T’. Adaptada de Ben-Dor (2007).*
+
+**Trabajo disponible.** Si te interesa, escribime: [lucas.monaldi@unc.edu.ar](mailto:lucas.monaldi@unc.edu.ar)

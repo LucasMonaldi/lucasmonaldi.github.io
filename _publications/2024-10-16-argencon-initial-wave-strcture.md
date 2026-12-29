@@ -9,17 +9,15 @@ venue: 'IEEE Biennial Congress of Argentina (ARGENCON)'
 paperurl: 'https://ieeexplore.ieee.org/document/10735984'
 ---
 
-*English title: Initial wave structure in a blast tube after a sudden energy release*
+El trabajo investiga la estructura de ondas que sigue a una liberación casi instantánea de energía y que termina formando una onda expansiva. Se centra en la evolución unidimensional ($1D$) del frente de choque, la superficie de contacto y el abanico de expansión en un *blast tube*.
 
-### Project Overview
-This research investigates the complex wave structure that follows a near-instantaneous energy release, leading to the configuration of a blast wave. The study focuses on understanding the one-dimensional ($1D$) evolution of the shock front, the contact surface, and the expansion fan in a blast tube environment.
+**Puntos principales**
 
-**Key Highlights:**
-* **Numerical Implementation:** High-fidelity simulations were performed using the **rhoCentralFoam** solver within **OpenFOAM**, employing the Kurganov-Noelle-Petrova (KNP) scheme.
-* **Stability Analysis:** A detailed study on mesh sensitivity and the Courant-Friedrichs-Lewy ($CFL$) condition was conducted. A key finding was the necessity of using very low $CFL$ values to prevent spurious numerical oscillations during the early stages of energy release.
-* **Thermodynamic Evolution:** The study tracks the temporal evolution of pressure, velocity, temperature, and density profiles, providing a clear picture of how the energy "bubble" transforms into a mature shock wave.
-* **Scheme Comparison:** Evaluated the performance of first-order upwind vs. higher-order limiters, concluding that while stability is paramount, the KNP scheme effectively resolves the sharp gradients involved.
+* **Implementación numérica:** las simulaciones se hicieron con el solver **rhoCentralFoam** de **OpenFOAM** y el esquema de Kurganov-Noelle-Petrova (KNP).
+* **Análisis de estabilidad:** se estudió en detalle la sensibilidad a la malla y a la condición de Courant-Friedrichs-Lewy ($CFL$). Un resultado clave es que hacen falta valores de $CFL$ muy bajos para evitar oscilaciones numéricas espurias en las primeras etapas de la liberación de energía.
+* **Evolución termodinámica:** se siguieron en el tiempo los perfiles de presión, velocidad, temperatura y densidad, que muestran cómo la «burbuja» de energía se transforma en una onda de choque desarrollada.
+* **Comparación de esquemas:** se evaluaron el esquema upwind de primer orden y limitadores de mayor orden. La estabilidad es prioritaria, y el esquema KNP resuelve bien los gradientes abruptos.
 
-**Paper available**. Please contact me if you are interested: lucas.monaldi@unc.edu.ar
+**Trabajo disponible.** Si te interesa, escribime: [lucas.monaldi@unc.edu.ar](mailto:lucas.monaldi@unc.edu.ar)
 
-**Note:** This is a **peer-reviewed full paper** published in the congress proceedings.
+**Nota:** trabajo completo con referato, publicado en las actas del congreso.

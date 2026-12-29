@@ -9,7 +9,7 @@ Código de https://lucasmonaldi.github.io, hecho con Jekyll y publicado con GitH
 | Textos de las páginas | `_pages/es/` y `_pages/en/` |
 | Trabajos profesionales | `_data/trabajos.yml` (los dos idiomas juntos) |
 | Notas de docencia | `_teaching/`, un archivo por nota |
-| Publicaciones | `_publications/`, un archivo por trabajo |
+| Publicaciones | `_publications/`: datos y resumen en español. `_publications_en/`: resumen en inglés |
 | Menú | `_data/navegacion.yml` |
 | Correo y enlaces del pie | `_config.yml` |
 | Colores y tipografía | `assets/css/sitio.css` |
@@ -32,7 +32,7 @@ permalink: /teaching/2027-03-01-mi-nota
 
 ## Sumar una publicación
 
-Copiar un archivo de `_publications/` y cambiar los datos. `type` puede ser `journal`, `conference` o `preprint`; los de congreso llevan además `evento`, por ejemplo `"MECOM 2027"`.
+Copiar un archivo de `_publications/` y cambiar los datos. `type` puede ser `journal`, `conference` o `preprint`; los de congreso llevan además `evento`, por ejemplo `"MECOM 2027"`. El resumen en inglés va en `_publications_en/`, en un archivo con el mismo nombre; sin ese archivo, la versión en inglés enlaza al resumen en español.
 
 ## Verlo en la computadora
 

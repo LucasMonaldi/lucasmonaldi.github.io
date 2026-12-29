@@ -9,8 +9,6 @@ venue: '29º Jornadas Argentinas de Ingeniería Estructural (JAIE)'
 paperurl: 'https://aiearg.org.ar/wp-content/uploads/2026/10/16-TRABAJOS-JORNADAS-2026.pdf'
 ---
 
-*English title: Evaluation of blast loads on storage tanks using numerical simulations*
+Presentado en **JAIE 2026**, del 16 al 18 de septiembre, Córdoba (Argentina). Autores: Lucas Monaldi y Sergio Elaskar.
 
-Presented at **JAIE 2026**, September 16-18, Córdoba (Argentina). Authors: Lucas Monaldi and Sergio Elaskar.
-
-This paper is a condensed version of our [2025 article in Process Safety and Environmental Protection](https://doi.org/10.1016/j.psep.2025.107782). It presents an OpenFOAM-based tool to predict blast pressure loads on fuel tanks, and shows how the height of the explosion changes the pressure distribution on the tank.
+Este trabajo es una versión condensada de nuestro [artículo de 2025 en Process Safety and Environmental Protection](https://doi.org/10.1016/j.psep.2025.107782). Presenta una herramienta basada en OpenFOAM para predecir las cargas de presión por explosiones sobre tanques de combustible, y muestra cómo la altura de la explosión cambia la distribución de presión sobre el tanque.

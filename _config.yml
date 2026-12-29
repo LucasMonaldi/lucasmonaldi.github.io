@@ -20,12 +20,17 @@ author:
 collections:
   publications:
     output: true
+  publications_en:
+    output: true
+    permalink: /en/publication/:name
   teaching:
     output: true
 
 defaults:
   - scope: {path: "", type: publications}
     values: {layout: publicacion, lang: es, seccion: publicaciones, traduccion: /en/publications/}
+  - scope: {path: "", type: publications_en}
+    values: {layout: publicacion, lang: en, seccion: publicaciones, traduccion: /publicaciones/}
   - scope: {path: "", type: teaching}
     values: {layout: nota, lang: es, seccion: docencia, traduccion: /en/teaching/}
 

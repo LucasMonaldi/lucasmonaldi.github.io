@@ -9,6 +9,4 @@ venue: '8vo Congreso Argentino de Ingeniería Aeronáutica (CAIA 8)'
 paperurl: 'https://eventos.iua.edu.ar/event/1/contributions/100/'
 ---
 
-*English title: Shock wave interaction with solid surfaces: load assessment on fuel storage tanks*
-
-Presented at **CAIA 8**, November 26-28, 2025, Córdoba (Argentina). Authors: Lucas Monaldi, Luis Felipe Gutiérrez Marcantoni and Sergio Elaskar.
+Presentado en **CAIA 8**, del 26 al 28 de noviembre de 2025, Córdoba (Argentina). Autores: Lucas Monaldi, Luis Felipe Gutiérrez Marcantoni y Sergio Elaskar.

@@ -9,18 +9,15 @@ venue: 'VIII Congreso de Matemática Aplicada, Computacional e Industrial, 2021'
 paperurl: 'https://www.researchgate.net/profile/Sergio-Elaskar/publication/353351675_SIMULACION_NUMERICA_DEL_FLUJO_ALREDEDOR_DE_UN_PERFIL_AERODINAMICO_EN_REGIMEN_TRANSONICO/links/60f7143b169a1a0103a829b7/SIMULACION-NUMERICA-DEL-FLUJO-ALREDEDOR-DE-UN-PERFIL-AERODINAMICO-EN-REGIMEN-TRANSONICO.pdf'
 ---
 
-*English title: Numerical simulation of the flow around an aerodynamic profile in transonic regime*
+Simulación numérica del **perfil supercrítico RAE 2822** en flujo transónico con **ANSYS Fluent**. El trabajo evalúa cómo distintos modelos de turbulencia capturan fenómenos complejos, como la interacción entre la onda de choque y la capa límite.
 
-### Project Overview
-This study focuses on the numerical simulation of the **RAE 2822 supercritical airfoil** in transonic flow conditions using **ANSYS Fluent**. The research evaluates the performance of different turbulence models in capturing complex phenomena such as shock-boundary layer interactions.
+**Puntos principales**
 
-**Key Highlights:**
-* **Turbulence Modeling:** Compared several models, including Spalart-Allmaras, $k-\omega$ SST, and Transition SST. The **Spalart-Allmaras** model showed the best overall performance for this specific transonic case.
-* **Validation:** Results for lift ($C_L$) and drag ($C_D$) coefficients, pressure distribution ($C_p$), and boundary layer velocity profiles were validated against experimental wind tunnel data from AGARD reports.
-* **Shock Wave Capture:** The simulation accurately predicted the shock wave position at approximately 53% of the chord ($x/c \approx 0.53$).
-* **Numerical Strategy:** Implemented a mixed meshing strategy and a small trailing edge chamfer to ensure high mesh quality ($y^+ < 1$) within the constraints of student-version software.
+* **Modelos de turbulencia:** se compararon varios, entre ellos Spalart-Allmaras, $k-\omega$ SST y Transition SST. El modelo de **Spalart-Allmaras** tuvo el mejor desempeño general en este caso transónico.
+* **Validación:** los coeficientes de sustentación ($C_L$) y resistencia ($C_D$), la distribución de presión ($C_p$) y los perfiles de velocidad en la capa límite se validaron con datos experimentales de túnel de viento de informes AGARD.
+* **Onda de choque:** la simulación predijo con precisión su posición, aproximadamente al 53% de la cuerda ($x/c \approx 0.53$).
+* **Estrategia numérica:** se usaron una malla mixta y un pequeño chaflán en el borde de fuga para lograr una buena calidad de malla ($y^+ < 1$) dentro de los límites de la versión estudiantil del software.
 
+**Nota:** trabajo completo con referato, publicado en las actas del congreso. Presentado en **MACI 2021**.
 
-**Note:** This is a **peer-reviewed full paper** published in the congress proceedings. Conference paper presented at **MACI 2021**.
-
-**Paper available**. Please contact me if you are interested: lucas.monaldi@unc.edu.ar
+**Trabajo disponible.** Si te interesa, escribime: [lucas.monaldi@unc.edu.ar](mailto:lucas.monaldi@unc.edu.ar)

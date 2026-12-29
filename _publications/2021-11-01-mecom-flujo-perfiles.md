@@ -9,17 +9,16 @@ venue: 'XXXVII Congreso Argentino de Mecánica Computacional (MECOM 2021)'
 paperurl: 'http://venus.ceride.gov.ar/ojs/index.php/mc/article/view/6070'
 ---
 
-*English title: Numerical study of the flow around aerodynamic profiles in subsonic, transonic and supersonic regime*
+Estudio del desempeño aerodinámico de tres perfiles en distintos regímenes de flujo con **ANSYS Fluent**. El trabajo se centra en la validación de modelos de turbulencia y en la captura numérica de fenómenos complejos del flujo.
 
-### Project Overview
-This comprehensive study evaluates the aerodynamic performance of three different airfoils across various flow regimes using **ANSYS Fluent**. The research focuses on turbulence model validation and the numerical capture of complex fluid phenomena.
+**Puntos principales**
 
-**Key Highlights:**
-* **Multi-Regime Analysis:** * **Subsonic:** Validation of the **NACA 0012** airfoil.
-    * **Transonic:** Analysis of the **RAE 2822** supercritical airfoil, focusing on shock-wave/boundary-layer interaction.
-    * **Supersonic:** Study of an **asymmetric diamond airfoil** and its characteristic shock and expansion wave patterns.
-* **Turbulence Modeling:** Evaluation of several models ($k-\omega$ SST, Spalart-Allmaras, and Transition SST) to determine their accuracy in predicting lift ($C_L$), drag ($C_D$), and pressure distributions ($C_p$).
-* **Boundary Layer Physics:** Detailed comparison of velocity profiles and friction coefficients against experimental AGARD and NASA data.
-* **Numerical Strategy:** Implementation of specific meshing techniques (mixed meshes and trailing edge treatment) to optimize results within the constraints of student-edition software.
+* **Tres regímenes:**
+    * **Subsónico:** validación del perfil **NACA 0012**.
+    * **Transónico:** análisis del perfil supercrítico **RAE 2822**, con foco en la interacción entre onda de choque y capa límite.
+    * **Supersónico:** estudio de un **perfil diamante asimétrico** y de sus ondas de choque y de expansión.
+* **Modelos de turbulencia:** se evaluaron $k-\omega$ SST, Spalart-Allmaras y Transition SST para determinar su precisión al predecir la sustentación ($C_L$), la resistencia ($C_D$) y la distribución de presión ($C_p$).
+* **Capa límite:** los perfiles de velocidad y los coeficientes de fricción se compararon en detalle con datos experimentales de AGARD y NASA.
+* **Estrategia numérica:** se aplicaron técnicas específicas de mallado (mallas mixtas y tratamiento del borde de fuga) para optimizar los resultados dentro de los límites de la versión estudiantil del software.
 
-**Note:** Presented in the Student Poster Section of **MECOM 2021**.
+**Nota:** presentado en la sección de pósteres de estudiantes de **MECOM 2021**.
