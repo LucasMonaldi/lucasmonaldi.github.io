@@ -1,5 +1,5 @@
 ---
-excerpt: 'A comprehensive validation of the KNP scheme in OpenFOAM for predicting regular and Mach shock reflections in unsteady flows.'
+excerpt: 'Validation of the KNP scheme in OpenFOAM for predicting regular and Mach shock reflections in unsteady flows.'
 ---
 ### The physics of shock wave reflections
 
@@ -14,7 +14,7 @@ We simulated a shock wave traveling through a channel and hitting a wedge. This 
 
  **Why it matters:**
 
-This paper serves as the **scientific backbone** that validates the tools I use in my PhD research on blast loads and their interaction with solid surfaces.
+This paper validates the tools I use in my PhD research on blast loads and their interaction with solid surfaces.
 
 
 ![Numerical schlieren images of the shock reflection](/images/paper_symmetry_2.jpg)

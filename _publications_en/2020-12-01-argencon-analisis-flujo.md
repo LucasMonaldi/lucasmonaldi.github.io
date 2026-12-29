@@ -9,8 +9,8 @@ This research presents an aerodynamic study of a **diamond-shaped airfoil** oper
 
 **Key Highlights:**
 * **Theoretical Validation:** The study analyzed the formation of oblique shock waves at the leading edge and Prandtl-Meyer expansion fans at the mid-section.
-* **Results:** We achieved an excellent correlation between the numerical Lift ($C_L$) and Drag ($C_D$) coefficients and the theoretical predictions.
-* **Practical Application:** This work served as a fundamental baseline for understanding the behavior of control surfaces in high-speed flight vehicles.
+* **Results:** The numerical Lift ($C_L$) and Drag ($C_D$) coefficients correlated very well with the theoretical predictions.
+* **Practical Application:** This work served as a baseline for understanding the behavior of control surfaces in high-speed flight vehicles.
 
 
 **Note:** This is a **peer-reviewed full paper** published in the congress proceedings. Conference paper presented at **IEEE - ARGENCON 2020**.

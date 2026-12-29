@@ -6,10 +6,10 @@
 This research investigates the complex wave structure that follows a near-instantaneous energy release, leading to the configuration of a blast wave. The study focuses on understanding the one-dimensional ($1D$) evolution of the shock front, the contact surface, and the expansion fan in a blast tube environment.
 
 **Key Highlights:**
-* **Numerical Implementation:** High-fidelity simulations were performed using the **rhoCentralFoam** solver within **OpenFOAM**, employing the Kurganov-Noelle-Petrova (KNP) scheme.
+* **Numerical Implementation:** Simulations were performed using the **rhoCentralFoam** solver within **OpenFOAM**, employing the Kurganov-Noelle-Petrova (KNP) scheme.
 * **Stability Analysis:** A detailed study on mesh sensitivity and the Courant-Friedrichs-Lewy ($CFL$) condition was conducted. A key finding was the necessity of using very low $CFL$ values to prevent spurious numerical oscillations during the early stages of energy release.
-* **Thermodynamic Evolution:** The study tracks the temporal evolution of pressure, velocity, temperature, and density profiles, providing a clear picture of how the energy "bubble" transforms into a mature shock wave.
-* **Scheme Comparison:** Evaluated the performance of first-order upwind vs. higher-order limiters, concluding that while stability is paramount, the KNP scheme effectively resolves the sharp gradients involved.
+* **Thermodynamic Evolution:** The study tracks the temporal evolution of pressure, velocity, temperature, and density profiles, showing how the energy "bubble" transforms into a mature shock wave.
+* **Scheme Comparison:** Evaluated the performance of first-order upwind vs. higher-order limiters, concluding that stability comes first and that the KNP scheme resolves the sharp gradients involved.
 
 **Paper available**. Please contact me if you are interested: lucas.monaldi@unc.edu.ar
 

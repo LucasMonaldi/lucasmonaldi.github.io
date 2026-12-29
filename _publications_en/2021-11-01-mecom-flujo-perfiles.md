@@ -3,7 +3,7 @@
 *English title: Numerical study of the flow around aerodynamic profiles in subsonic, transonic and supersonic regime*
 
 ### Project Overview
-This comprehensive study evaluates the aerodynamic performance of three different airfoils across various flow regimes using **ANSYS Fluent**. The research focuses on turbulence model validation and the numerical capture of complex fluid phenomena.
+This study evaluates the aerodynamic performance of three different airfoils across various flow regimes using **ANSYS Fluent**. The research focuses on turbulence model validation and the numerical capture of complex fluid phenomena.
 
 **Key Highlights:**
 * **Multi-Regime Analysis:**

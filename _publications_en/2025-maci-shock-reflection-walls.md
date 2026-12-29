@@ -9,7 +9,7 @@ This study evaluates the predictive capability of the **rhoCentralFoam** solver 
 * **Experimental Validation:** Numerical results were compared against experimental data from hemispherical explosive charges and overpressure sensors (Ridoux et al.), showing high correlation.
 * **High-Performance Computing (HPC):** The simulations utilized high-resolution meshes of approximately **13 million elements** to accurately capture the shock front and pressure peaks.
 * **Numerical Configuration:** Implemented the Kurganov, Noelle, and Petrova (KNP) scheme with a $CFL$ number of $0.5$ to ensure stability and precision in the high-gradient regions.
-* **Practical Applications:** The methodology provides a robust tool for calculating the structural load on protective barriers and evaluating safety distances in industrial explosion scenarios.
+* **Practical Applications:** The methodology can be used to calculate the structural load on protective barriers and evaluate safety distances in industrial explosion scenarios.
 
 ![Mach Stem Interaction](/images/maci2025_caso_estudio.jpg)
 *Figure: Case of study.*

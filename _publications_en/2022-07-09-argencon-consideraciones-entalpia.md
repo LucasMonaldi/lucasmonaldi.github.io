@@ -7,9 +7,9 @@ This research explores the evolution of stagnation enthalpy ($h_0$) in isentropi
 
 **Key Highlights:**
 * **Theoretical Derivation:** Development of mathematical expressions to describe how stagnation enthalpy fluctuates when the flow field changes over time.
-* **Numerical Verification:** Use of **OpenFOAM** to solve the Euler equations and validate the theoretical findings through high-fidelity simulations.
-* **Key Result:** The numerical results accurately confirm that in unsteady flows, the local change in pressure over time ($\partial p / \partial t$) is the primary driver of stagnation enthalpy variation.
-* **Solver Accuracy:** Demonstrated the capability of the KNP scheme within OpenFOAM to track thermodynamic properties in complex, time-dependent scenarios.
+* **Numerical Verification:** Use of **OpenFOAM** to solve the Euler equations and validate the theoretical findings.
+* **Key Result:** The numerical results confirm that in unsteady flows, the local change in pressure over time ($\partial p / \partial t$) is the primary driver of stagnation enthalpy variation.
+* **Solver Accuracy:** The KNP scheme within OpenFOAM was able to track thermodynamic properties in complex, time-dependent scenarios.
 
 **Note:** This is a **peer-reviewed full paper** published in the congress proceedings.
 
