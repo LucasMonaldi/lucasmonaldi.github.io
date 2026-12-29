@@ -4,6 +4,7 @@ collection: publications
 type: conference
 permalink: /publication/conference/2020-12-01-argencon-analisis-flujo
 date: 2020-12-01
+evento: "ARGENCON 2020"
 venue: 'IEEE Biennial Congress of Argentina (ARGENCON), 2020'
 paperurl: 'https://ieeexplore.ieee.org/document/9505368'
 ---

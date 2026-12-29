@@ -1,0 +1,11 @@
+# Menú del sitio, en el orden en que aparece.
+es:
+  - {seccion: explosiones, titulo: "Explosiones", url: /explosiones/}
+  - {seccion: trabajo, titulo: "Trabajo profesional", url: /trabajo/}
+  - {seccion: docencia, titulo: "Docencia", url: /docencia/}
+  - {seccion: publicaciones, titulo: "Publicaciones", url: /publicaciones/}
+en:
+  - {seccion: explosiones, titulo: "Explosions", url: /en/explosions/}
+  - {seccion: trabajo, titulo: "Professional work", url: /en/work/}
+  - {seccion: docencia, titulo: "Teaching", url: /en/teaching/}
+  - {seccion: publicaciones, titulo: "Publications", url: /en/publications/}

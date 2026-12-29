@@ -4,6 +4,7 @@ collection: publications
 type: conference
 permalink: /publication/conference/2023-05-01-maci-reflexion-onda-choque
 date: 2023-05-01
+evento: "MACI 2023"
 venue: 'Congreso de Matemática Aplicada, Computacional e Industrial (MACI) - 2023'
 paperurl: 'https://www.researchgate.net/publication/375912637_REFLEXION_DE_ONDA_DE_CHOQUE_INESTACIONARIA_CILINDRICA_SOBRE_PARED_RECTA_EMPLEANDO_OPENFOAM'
 ---

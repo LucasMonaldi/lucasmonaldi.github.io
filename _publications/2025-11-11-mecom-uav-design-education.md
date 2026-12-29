@@ -4,6 +4,7 @@ collection: publications
 type: conference
 permalink: /publication/conference/2025-11-11-mecom-uav-design-education
 date: 2025-11-11
+evento: "MECOM 2025"
 venue: 'XLI Congress on Numerical Methods and their Applications (MECOM 2025)'
 paperurl: 'https://doi.org/10.70567/mc.v42.ocsid8516'
 ---
@@ -19,7 +20,7 @@ This paper describes the application of systems engineering methodologies to the
 * **Numerical Tools:** Use of simulation and numerical analysis as primary decision-making tools to resolve engineering trade-offs and technical uncertainties.
 * **Methodology:** Detailed breakdown of the design cycle, from initial mission requirements and cargo constraints to final engineering solutions.
 
-![Cases studied]({{ base_path }}/images/mecom2025_Configuraciones_page.jpg)
+![Cases studied](/images/mecom2025_Configuraciones_page.jpg)
 *Figure: Configurations proposed by the students.*
 
 **Note:** This is a **peer-reviewed full paper** published in the congress proceedings.

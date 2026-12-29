@@ -1,5 +1,8 @@
 ---
-title: "Diplomatura Aprender a Enseñar Distinto"
+title: "Enseñar en escenarios híbridos y con IA"
+resumen: "“La bi-modalidad no consiste en ‘subir materiales a un aula virtual’, sino en diseñar un ecosistema integrado.”"
+coautores: "Mauro Maza y Luis Soria Castro"
+orden: 2
 collection: teaching
 type: "Formación docente"
 permalink: /teaching/2026-03-20-diplo-aprender-ense
@@ -28,7 +31,7 @@ Entiendo que la diplomatura seguirá con su cursado y si a alguien le resulta in
 
 Comparto a continuación la reflexión final redactada para el trabajo final de la Diplomatura, que consistió en diseñar un proyecto integrando todos los conocimientos de la diplomatura.
 
-# Reflexiones acerca de la experimentación (realizada o proyectada)
+## Reflexiones acerca de la experimentación (realizada o proyectada)
 
 Dado que este formato es novedoso para los docentes de la cátedra, lo primero que pensamos es en lograr una coherencia e integración de los entornos. Como docentes, nuestro mayor aprendizaje fue comprender que la bi-modalidad no consiste en "subir materiales a un aula virtual", sino en diseñar un ecosistema integrado. El desafío es asegurar que las actividades presenciales y virtuales se articulen en torno a los mismos objetivos de aprendizaje, complementándose en lugar de duplicarse, y así eficientizar al máximo el tiempo que le dedicamos a la materia. Entendemos que esto no es algo que se logre rápidamente, sino que es un proceso en el que los docentes aprenderemos con la práctica y el feedback con nuestros estudiantes.
 Uno de los objetivos del trabajo es desarrollar la autonomía y autorregulación estudiantil. Aunque el modelo promueve la autonomía, el reto del docente es acompañar este proceso con orientaciones claras y retroalimentaciones periódicas, explicitando las maneras en que se integrarán las dos modalidades y cómo se espera la organización del trabajo autónomo.

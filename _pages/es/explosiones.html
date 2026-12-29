@@ -1,0 +1,81 @@
+---
+layout: base
+title: "Explosiones"
+description: "Investigación sobre cargas por explosiones en tanques y complejos industriales, contada sin ecuaciones."
+lang: es
+permalink: /explosiones/
+traduccion: /en/explosions/
+seccion: explosiones
+---
+
+<section class="ancho encabezado pila">
+  <h1>Explosiones</h1>
+  <p class="bajada">Mi investigación doctoral en la UNC y el CONICET, hecha con mis coautores y contada sin ecuaciones.</p>
+</section>
+
+<section class="indigo banda">
+  <div class="ancho g2 centrada">
+    <figure><img src="{{ "/images/sitio/ezeiza-deposito-la-nacion.jpg" | relative_url }}" alt="Depósito azul colapsado, con la estructura metálica retorcida, junto a un tanque blanco en pie" width="768" height="432" loading="lazy"><figcaption>El depósito de Iron Mountain y el tanque vecino, después de la explosión. Foto: La Nación.</figcaption></figure>
+    <div class="pila">
+      <h2>Ezeiza, 2025: ¿por qué cayó el depósito y no el tanque?</h2>
+      <p>El 14 de noviembre de 2025 una explosión sacudió el polígono industrial de Ezeiza. El depósito quedó destruido. El tanque de al lado, sin daños importantes a la vista.</p>
+      <p>Reconstruimos la onda expansiva en 3D. A una distancia parecida, el depósito recibió más presión: las ondas reflejadas en otro edificio se concentraron sobre su fachada plana, mientras que el tanque quedó en una zona protegida.</p>
+    </div>
+  </div>
+</section>
+
+<section class="ancho banda espaciada">
+  <div class="g2">
+    <figure><img src="{{ "/images/sitio/ezeiza-80ms.jpg" | relative_url }}" alt="Simulación a los 80 milisegundos: la onda llega al edificio I" width="1400" height="529" loading="lazy"><figcaption>80 milésimas de segundo: la onda llega al edificio I y se refleja.</figcaption></figure>
+    <figure><img src="{{ "/images/sitio/ezeiza-200ms.jpg" | relative_url }}" alt="Simulación a los 200 milisegundos: la onda rodea los edificios I y II" width="1400" height="533" loading="lazy"><figcaption>200 milésimas: rodea los edificios I y II y avanza hacia el tanque (III) y el depósito (IV).</figcaption></figure>
+  </div>
+  <div class="g3">
+    <div class="pila">
+      <h3>De dónde sale la energía</h3>
+      <p>Del tiempo que tardó la onda en llegar a quien filmaba, a unos 755 m. Usamos 0,022 kt de TNT como escenario de trabajo, dentro de un rango amplio: hay una sola grabación útil.</p>
+    </div>
+    <div class="pila">
+      <h3>Qué no dice la simulación</h3>
+      <p>Calcula cargas, no daños. Los edificios I y II recibieron más carga que el depósito y quedaron en pie: también importa cómo está construido cada uno.</p>
+    </div>
+    <div class="pila">
+      <h3>Estado</h3>
+      <p>El artículo está en segunda revisión en la revista Shock Waves. Todavía no fue aceptado.</p>
+      <a class="ir" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7162934">Leer el preprint (en inglés)</a>
+    </div>
+  </div>
+  <div class="prensa">
+    <h3>La explosión en la prensa</h3>
+    <ul class="g2">
+      <li><a lang="es" href="https://www.lanacion.com.ar/sociedad/impactante-explosion-en-carlos-spegazzini-se-incendio-la-fabrica-de-sinteplast-nid14112025/">Una impactante explosión en Ezeiza provocó un incendio que afectó varias plantas industriales</a><span class="donde">La Nación, 15 de noviembre de 2025</span></li>
+      <li><a lang="es" href="https://www.lanacion.com.ar/sociedad/explosion-en-ezeiza-sospechan-que-un-barril-de-fosforo-roto-podria-haber-desencadenado-el-siniestro-nid18112025/">Explosión en Ezeiza: sospechan que un barril de fósforo roto podría haber desencadenado el siniestro del parque industrial</a><span class="donde">La Nación, 18 de noviembre de 2025</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="ancho">
+  <article class="caso g2">
+    <div class="pila">
+      <h2>La altura de una explosión cambia lo que un tanque tiene que soportar</h2>
+      <p><strong>La pregunta.</strong> Los cálculos de riesgo suelen suponer que la explosión ocurre a nivel del suelo. En un accidente real puede ocurrir más arriba. ¿Importa?</p>
+      <p><strong>Qué hicimos.</strong> Simulamos explosiones a seis alturas, desde el suelo hasta 12 m, junto a un tanque cilíndrico de combustible.</p>
+      <p><strong>Qué encontramos.</strong> A ciertas alturas intermedias, la onda y su reflejo en el suelo se unen en un frente más fuerte. La presión en la base del tanque llegó a 180 kPa, más de lo que predicen los modelos a nivel del suelo.</p>
+      <div class="enlaces"><a class="ir" href="https://doi.org/10.1016/j.psep.2025.107782">Leer el artículo (2025, en inglés)</a></div>
+    </div>
+    <div>
+      <figure><img class="recorte" src="{{ "/images/sitio/explosion-suelo.jpg" | relative_url }}" alt="Onda de una explosión a nivel del suelo llegando a un tanque" width="846" height="448" loading="lazy"><figcaption>Explosión a nivel del suelo</figcaption></figure><figure><img class="recorte" src="{{ "/images/sitio/explosion-altura.jpg" | relative_url }}" alt="Onda de una explosión a 7,2 metros, con un frente rojo más intenso cerca del suelo" width="884" height="448" loading="lazy"><figcaption>Explosión a 7,2 m: el frente es más fuerte cerca del suelo</figcaption></figure>
+    </div>
+  </article>
+  <article class="caso g2">
+    <div class="pila">
+      <h2>¿Se puede confiar en una herramienta de código abierto?</h2>
+      <p><strong>La pregunta.</strong> Antes de usar una simulación para evaluar un sitio real, hay que saber cuánto se puede equivocar.</p>
+      <p><strong>Qué hicimos.</strong> Comparamos nuestro procedimiento en OpenFOAM con la teoría de Sedov, la guía UFC 3-340-02 y datos experimentales.</p>
+      <p><strong>Qué encontramos.</strong> Lejos de la explosión, el error fue menor a 10% en presión reflejada y a 5% en tiempo de llegada.</p>
+      <div class="enlaces"><a class="ir" href="https://doi.org/10.1177/20414196261491981">Leer la validación (2026, en inglés)</a><a class="ir" href="https://doi.org/10.18359/rfcb.7052">Estudio de reflexión (2024)</a></div>
+    </div>
+    <div>
+      <figure><img src="{{ "/images/sitio/reflexion-onda.jpg" | relative_url }}" alt="Cinco cuadros de una reflexión de onda de choque que crece sobre una pared" width="1092" height="325" loading="lazy"><figcaption>Una reflexión de onda de choque crece sobre una pared, entre 775 y 1000 millonésimas de segundo.</figcaption></figure>
+    </div>
+  </article>
+</section>

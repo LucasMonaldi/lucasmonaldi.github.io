@@ -1,0 +1,14 @@
+<div class="trabajos{% if include.detalle %} grandes{% endif %}">
+{%- for t in site.data.trabajos %}
+  <div>
+    <span class="fecha">{{ t.fecha }}</span>
+    <div>
+      <h3>{{ t[page.lang].titulo }}</h3>
+      {%- if include.detalle %}
+      <p>{{ t[page.lang].detalle }}</p>
+      {%- endif %}
+      <p class="programa">{{ t.programa }}</p>
+    </div>
+  </div>
+{%- endfor %}
+</div>

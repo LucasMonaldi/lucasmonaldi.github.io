@@ -4,6 +4,7 @@ collection: publications
 type: conference
 permalink: /publication/conference/2021-11-01-mecom-flujo-perfiles
 date: 2021-11-01
+evento: "MECOM 2021"
 venue: 'XXXVII Congreso Argentino de Mecánica Computacional (MECOM 2021)'
 paperurl: 'http://venus.ceride.gov.ar/ojs/index.php/mc/article/view/6070'
 ---

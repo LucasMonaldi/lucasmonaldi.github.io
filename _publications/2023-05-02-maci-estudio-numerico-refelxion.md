@@ -4,6 +4,7 @@ collection: publications
 type: conference
 permalink: /publication/conference/2023-05-02-maci-estudio-numerico-refelxion
 date: 2023-05-22
+evento: "MACI 2023"
 venue: 'Congreso de Matemática Aplicada, Computacional e Industrial (MACI)'
 paperurl: 'https://www.researchgate.net/publication/373482491_Estudio_numerico_sobre_la_reflexion_de_ondas_de_choque_inestacionarias_en_configuraciones_tridimensionales'
 ---

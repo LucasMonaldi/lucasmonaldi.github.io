@@ -1,0 +1,59 @@
+---
+layout: base
+title: "Teaching"
+description: "Notes on what we try in class in Fluid Mechanics and Isostatic Structures at UNC, Argentina."
+lang: en
+permalink: /en/teaching/
+traduccion: /docencia/
+seccion: docencia
+redirect_from:
+  - /teaching/
+---
+
+<section class="indigo banda">
+  <div class="ancho pila">
+    <h1>What do we want students to learn?</h1>
+    <p class="bajada">It is the question behind my teaching, and I do not have a final answer. Here I write down what we try in class and what we learn from it.</p>
+  </div>
+</section>
+
+<section class="ancho banda espaciada">
+  <h2>Notes</h2>
+  <div class="notas">
+  {%- assign notas = site.teaching | sort: "orden" %}
+  {%- for nota in notas %}
+    <article class="pila">
+      <h3 lang="es">{{ nota.title }}</h3>
+      <p lang="es">{{ nota.resumen }}</p>
+      <div class="enlaces"><a class="ir" href="{{ nota.url | relative_url }}" aria-label="Read in Spanish: {{ nota.title }}">Read in Spanish</a>{% if nota.coautores %}<span class="ir chico">Written with {{ nota.coautores }}</span>{% endif %}</div>
+    </article>
+  {%- endfor %}
+  </div>
+</section>
+
+<section class="cielo banda">
+  <div class="ancho g3">
+    <div class="pila">
+      <h3>Fluid Mechanics</h3>
+      <p>Adjunct Professor since 2026, Assistant Professor from 2023. For aerospace and industrial engineering students.</p>
+    </div>
+    <div class="pila">
+      <h3>Isostatic Structures</h3>
+      <p>Assistant Professor since 2024. For mechanical, electromechanical and aerospace engineering students.</p>
+    </div>
+    <div class="pila">
+      <h3>Solved problems on video</h3>
+      <p>I record solved exercises, something students always ask for. In Spanish.</p>
+      <a class="ir" href="https://www.youtube.com/@LUCASMONALDI/playlists">Watch on YouTube</a>
+    </div>
+  </div>
+</section>
+
+<section class="ancho banda g2 centrada">
+  <div class="pila">
+    <h2>Students designing an aircraft</h2>
+    <p>A paper I co-authored describes a course project in which students designed an unmanned aircraft to deliver small, fragile cargo, using simulation to decide between options.</p>
+    <a class="ir" href="https://doi.org/10.70567/mc.v42.ocsid8516">Read the paper (2025, in Spanish)</a>
+  </div>
+  <figure><img src="{{ "/images/sitio/uav-estudiantes.jpg" | relative_url }}" alt="Two unmanned aircraft designs: one with a conventional tail and one flying wing" width="1205" height="275" loading="lazy"><figcaption>The two configurations proposed by the students.</figcaption></figure>
+</section>

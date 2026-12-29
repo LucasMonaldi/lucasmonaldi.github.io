@@ -4,6 +4,7 @@ collection: publications
 type: conference
 permalink: /publication/conference/2021-05-03-maci-perfil-transonico
 date: 2021-05-03
+evento: "MACI 2021"
 venue: 'VIII Congreso de Matemática Aplicada, Computacional e Industrial, 2021'
 paperurl: 'https://www.researchgate.net/profile/Sergio-Elaskar/publication/353351675_SIMULACION_NUMERICA_DEL_FLUJO_ALREDEDOR_DE_UN_PERFIL_AERODINAMICO_EN_REGIMEN_TRANSONICO/links/60f7143b169a1a0103a829b7/SIMULACION-NUMERICA-DEL-FLUJO-ALREDEDOR-DE-UN-PERFIL-AERODINAMICO-EN-REGIMEN-TRANSONICO.pdf'
 ---

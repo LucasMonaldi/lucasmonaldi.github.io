@@ -25,12 +25,12 @@ We simulated a shock wave traveling through a channel and hitting a wedge. This 
 This paper serves as the **scientific backbone** that validates the tools I use in my PhD research on blast loads and their interaction with solid surfaces.
 
 
-![Shock Wave Reflection Patterns]({{ base_path }}/images/paper_symmetry_1.png)
+![Numerical schlieren images of the shock reflection](/images/paper_symmetry_2.jpg)
 
 *Figure: Wave structure obtained as numerical schlieren images. In this case we observed the incident shock, the reflected one, the Mach stem and the contact discontinuity.*
 
 
-![Shock Wave Reflection Patterns Ben-Dor]({{ base_path }}/images/paper_symmetry_2.jpg)
+![Diagram of a transitional Mach reflection](/images/paper_symmetry_1.png)
 
 *Figure:  Case of pseudo-steady transitional Mach-reflection. The position of the reflection point R, the triple point T and the second triple point T’ is shown. Adapted from Ben-Dor (2007).* 
 

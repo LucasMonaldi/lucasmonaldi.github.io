@@ -1,7 +1,8 @@
 ---
-title: "Estructuras Isostáticas"
+title: "Estructuras Isostáticas: los primeros problemas reales"
+resumen: "Esta es probablemente la primera oportunidad que tienen los estudiantes de enfrentarse a casos (aunque sea un poco) más cercanos a la vida profesional."
 collection: teaching
-order: 2
+orden: 3
 type: "Grado"
 permalink: /teaching/2024-06-01-estructuras-isostaticas
 venue: "Facultad de Ciencias Exactas, Físicas y Naturales, UNC"
@@ -10,8 +11,6 @@ location: "Córdoba, Argentina"
 ---
 
 Profesor Asistente (dedicación simple) - Estructuras Isostáticas - FCEFyN (UNC) desde 2024
-
-# Estructuras Isostáticas
 
 La materia corresponde al inicio de un largo camino en la rama de estructuras tanto para ingenieros mecánicos, electromecánicos y aeroespaciales. Durante el cursado los estudiantes deben aprender a trabajar con estructuras relativamente simples tanto en 2 como 3D, calculando especialmente reacciones en vínculos y esfuerzos internos. Este último es el más complejo para los estudiantes pues requiere de una abstracción necesaria para comprender cómo trabaja la estructura, relacionar diversos conceptos teóricos y enfrentarse a ejercicios que pueden demandarles entre 35 y 45 minutos.
 

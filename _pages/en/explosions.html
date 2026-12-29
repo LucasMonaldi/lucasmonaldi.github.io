@@ -1,0 +1,81 @@
+---
+layout: base
+title: "Explosions"
+description: "Research on blast loads on tanks and industrial sites, told without the equations."
+lang: en
+permalink: /en/explosions/
+traduccion: /explosiones/
+seccion: explosiones
+---
+
+<section class="ancho encabezado pila">
+  <h1>Explosions</h1>
+  <p class="bajada">My doctoral research at UNC and CONICET, done with my co-authors and told without the equations.</p>
+</section>
+
+<section class="indigo banda">
+  <div class="ancho g2 centrada">
+    <figure><img src="{{ "/images/sitio/ezeiza-deposito-la-nacion.jpg" | relative_url }}" alt="Collapsed blue warehouse with twisted steel frames next to a white tank still standing" width="768" height="432" loading="lazy"><figcaption>The Iron Mountain warehouse and the tank next to it, after the explosion. Photo: La Nación.</figcaption></figure>
+    <div class="pila">
+      <h2>Ezeiza, 2025: why did the warehouse fall and not the tank?</h2>
+      <p>On 14 November 2025 an explosion shook the Ezeiza industrial park, in Argentina. The warehouse was destroyed. The tank next to it showed no significant visible damage.</p>
+      <p>We reconstructed the blast wave in 3D. At a similar distance, the warehouse received more pressure: waves reflected off another building converged on its flat facade, while the tank sat in a sheltered zone.</p>
+    </div>
+  </div>
+</section>
+
+<section class="ancho banda espaciada">
+  <div class="g2">
+    <figure><img src="{{ "/images/sitio/ezeiza-80ms.jpg" | relative_url }}" alt="Simulation at 80 milliseconds: the wave reaches building I" width="1400" height="529" loading="lazy"><figcaption>80 thousandths of a second: the wave reaches building I and reflects.</figcaption></figure>
+    <figure><img src="{{ "/images/sitio/ezeiza-200ms.jpg" | relative_url }}" alt="Simulation at 200 milliseconds: the wave surrounds buildings I and II" width="1400" height="533" loading="lazy"><figcaption>200 thousandths: it surrounds buildings I and II and moves towards the tank (III) and the warehouse (IV).</figcaption></figure>
+  </div>
+  <div class="g3">
+    <div class="pila">
+      <h3>Where the energy comes from</h3>
+      <p>From the time the wave took to reach the person filming, about 755 m away. We use 0.022 kt of TNT as a working scenario, within a wide range: there is only one usable recording.</p>
+    </div>
+    <div class="pila">
+      <h3>What the simulation does not say</h3>
+      <p>It computes loads, not damage. Buildings I and II took more load than the warehouse and stayed up: how each one is built matters too.</p>
+    </div>
+    <div class="pila">
+      <h3>Status</h3>
+      <p>The paper is in its second review at the journal Shock Waves. It has not been accepted yet.</p>
+      <a class="ir" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7162934">Read the preprint</a>
+    </div>
+  </div>
+  <div class="prensa">
+    <h3>The explosion in the press</h3>
+    <ul class="g2">
+      <li><a lang="es" href="https://www.lanacion.com.ar/sociedad/impactante-explosion-en-carlos-spegazzini-se-incendio-la-fabrica-de-sinteplast-nid14112025/">Una impactante explosión en Ezeiza provocó un incendio que afectó varias plantas industriales</a><span class="donde">La Nación, 15 November 2025 (in Spanish)</span></li>
+      <li><a lang="es" href="https://www.lanacion.com.ar/sociedad/explosion-en-ezeiza-sospechan-que-un-barril-de-fosforo-roto-podria-haber-desencadenado-el-siniestro-nid18112025/">Explosión en Ezeiza: sospechan que un barril de fósforo roto podría haber desencadenado el siniestro del parque industrial</a><span class="donde">La Nación, 18 November 2025 (in Spanish)</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="ancho">
+  <article class="caso g2">
+    <div class="pila">
+      <h2>The height of an explosion changes what a tank has to withstand</h2>
+      <p><strong>The question.</strong> Risk calculations often assume an explosion at ground level. Real accidents can happen higher up. Does it matter?</p>
+      <p><strong>What we did.</strong> We simulated explosions at six heights, from the ground to 12 m, next to a cylindrical fuel tank.</p>
+      <p><strong>What we found.</strong> At some intermediate heights, the wave and its ground reflection merge into a stronger front. Pressure at the base of the tank reached up to 180 kPa, more than ground-level models predict.</p>
+      <div class="enlaces"><a class="ir" href="https://doi.org/10.1016/j.psep.2025.107782">Read the paper (2025)</a></div>
+    </div>
+    <div>
+      <figure><img class="recorte" src="{{ "/images/sitio/explosion-suelo.jpg" | relative_url }}" alt="Blast wave from a ground-level explosion reaching a tank" width="846" height="448" loading="lazy"><figcaption>Explosion at ground level</figcaption></figure><figure><img class="recorte" src="{{ "/images/sitio/explosion-altura.jpg" | relative_url }}" alt="Blast wave from an explosion at 7.2 metres, with a stronger red front near the ground" width="884" height="448" loading="lazy"><figcaption>Explosion at 7.2 m: the front is strongest near the ground</figcaption></figure>
+    </div>
+  </article>
+  <article class="caso g2">
+    <div class="pila">
+      <h2>Can an open-source tool be trusted with this?</h2>
+      <p><strong>The question.</strong> Before using a simulation to assess a real site, you need to know how far off it can be.</p>
+      <p><strong>What we did.</strong> We compared our OpenFOAM procedure with Sedov theory, the UFC 3-340-02 guideline and experimental data.</p>
+      <p><strong>What we found.</strong> Far from the explosion, errors stayed below 10% for reflected pressure and below 5% for arrival time.</p>
+      <div class="enlaces"><a class="ir" href="https://doi.org/10.1177/20414196261491981">Read the validation (2026)</a><a class="ir" href="https://doi.org/10.18359/rfcb.7052">Shock reflection study (2024, in Spanish)</a></div>
+    </div>
+    <div>
+      <figure><img src="{{ "/images/sitio/reflexion-onda.jpg" | relative_url }}" alt="Five frames of a simulated shock reflection growing over a wall" width="1092" height="325" loading="lazy"><figcaption>How a shock reflection grows along a wall, from 775 to 1000 millionths of a second.</figcaption></figure>
+    </div>
+  </article>
+</section>

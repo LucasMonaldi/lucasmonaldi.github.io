@@ -24,5 +24,5 @@ We simulated a sudden energy release generating a cylindrical shock wave. As thi
 **Why it matters:**
 Predicting the triple point's height allows engineers to determine how high a structure must be to be hit by the maximum pressure zone of a blast. This paper is part of my series of validations on shock wave physics.
 
-![Triple Point Trajectory]({{ base_path }}/images/paper_trayectoria.jpg)
+![Triple Point Trajectory](/images/paper_trayectoria.jpg)
 *Figure: Triple Point trajectory in Schlieren images. The incident and reflected shock waves, the Mach stem, and the contact discontinuity are also observed.*

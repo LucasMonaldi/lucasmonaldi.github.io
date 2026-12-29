@@ -4,6 +4,7 @@ collection: publications
 type: conference
 permalink: /publication/conference/2023-11-06-mecom-efecto-viscosidad
 date: 2023-11-06
+evento: "MECOM 2023"
 venue: 'XXXIX Congress on Numerical Methods and their Applications - Argentina'
 paperurl: 'https://amcaonline.org.ar/ojs/index.php/mc/article/view/6565'
 ---

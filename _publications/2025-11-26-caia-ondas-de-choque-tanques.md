@@ -4,6 +4,7 @@ collection: publications
 type: conference
 permalink: /publication/conference/2025-11-26-caia-ondas-de-choque-tanques
 date: 2025-11-26
+evento: "CAIA 2025"
 venue: '8vo Congreso Argentino de Ingeniería Aeronáutica (CAIA 8)'
 paperurl: 'https://eventos.iua.edu.ar/event/1/contributions/100/'
 ---
