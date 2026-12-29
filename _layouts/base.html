@@ -1,0 +1,77 @@
+{%- assign lang = page.lang | default: "es" -%}
+{%- if lang == "en" %}{% assign inicio = "/en/" %}{% else %}{% assign inicio = "/" %}{% endif -%}
+<!doctype html>
+<html lang="{{ lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{%- capture titulo %}{% if page.url == inicio %}{{ site.title }}{% else %}{{ page.title | strip_html }} | {{ site.title }}{% endif %}{% endcapture %}
+{%- if lang == "en" %}{% assign descripcion = page.description | default: page.excerpt | default: site.description_en %}{% else %}{% assign descripcion = page.description | default: site.description %}{% endif %}
+{%- assign descripcion = descripcion | markdownify | strip_html | strip_newlines | truncate: 200 %}
+<title>{{ titulo }}</title>
+<meta name="description" content="{{ descripcion | escape }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+{%- if page.traduccion and page.collection == nil %}
+<link rel="alternate" hreflang="{{ lang }}" href="{{ page.url | absolute_url }}">
+<link rel="alternate" hreflang="{% if lang == 'en' %}es{% else %}en{% endif %}" href="{{ page.traduccion | absolute_url }}">
+<link rel="alternate" hreflang="x-default" href="{% if lang == 'en' %}{{ page.traduccion | absolute_url }}{% else %}{{ page.url | absolute_url }}{% endif %}">
+{%- endif %}
+<meta property="og:title" content="{{ titulo | escape }}">
+<meta property="og:description" content="{{ descripcion | escape }}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:image" content="{{ '/images/sitio/portada-onda-tanque.jpg' | absolute_url }}">
+<link rel="icon" type="image/svg+xml" href="{{ '/images/favicon.svg' | relative_url }}">
+<link rel="icon" type="image/png" sizes="32x32" href="{{ '/images/favicon-32x32.png' | relative_url }}">
+<link rel="apple-touch-icon" sizes="180x180" href="{{ '/images/apple-touch-icon-180x180.png' | relative_url }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap">
+<link rel="stylesheet" href="{{ '/assets/css/sitio.css' | relative_url }}">
+{%- if page.collection == "publications" and content contains "$" %}
+<script>window.MathJax = {tex: {inlineMath: [["$", "$"]]}};</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+{%- endif %}
+</head>
+<body>
+<a class="saltar" href="#contenido">{% if lang == "en" %}Skip to content{% else %}Ir al contenido{% endif %}</a>
+<header class="ancho cabecera">
+  <a class="nombre" href="{{ inicio | relative_url }}">Lucas Monaldi</a>
+  <nav aria-label="{% if lang == 'en' %}Main{% else %}Principal{% endif %}">
+    {%- for item in site.data.navegacion[lang] %}
+    <a href="{{ item.url | relative_url }}"{% if page.seccion == item.seccion %} aria-current="page"{% endif %}>{{ item.titulo }}</a>
+    {%- endfor %}
+    {%- if page.traduccion %}
+    {%- if lang == "en" %}
+    <a class="idioma" lang="es" hreflang="es" aria-label="Versión en español" href="{{ page.traduccion | relative_url }}">ES</a>
+    {%- else %}
+    <a class="idioma" lang="en" hreflang="en" aria-label="English version" href="{{ page.traduccion | relative_url }}">EN</a>
+    {%- endif %}
+    {%- endif %}
+  </nav>
+</header>
+<main id="contenido">
+{{ content }}
+</main>
+<footer id="contacto">
+  <div class="ancho g3">
+    <div class="pila">
+      <h2>{% if lang == "en" %}Get in touch{% else %}Contacto{% endif %}</h2>
+      <p>{% if lang == "en" %}For a simulation project, a course or a question about a paper.{% else %}Por un proyecto de simulación, un curso o una consulta sobre un artículo.{% endif %}</p>
+      <a class="correo" href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+    </div>
+    <div>
+      <p class="redes">
+        <a href="{{ site.author.linkedin }}">LinkedIn</a>
+        <a href="{{ site.author.youtube }}">YouTube</a>
+        <a href="{{ site.author.googlescholar }}">Google Scholar</a>
+        <a href="{{ site.author.orcid }}">ORCID</a>
+        <a href="{{ site.author.researchgate }}">ResearchGate</a>
+        <a href="{{ '/cv/' | relative_url }}">CV (PDF)</a>
+      </p>
+      <p class="chico">Córdoba, Argentina</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

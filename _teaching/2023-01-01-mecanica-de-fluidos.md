@@ -1,7 +1,8 @@
 ---
-title: "Mecánica de los Fluidos"
+title: "Mecánica de los Fluidos: la pregunta sigue abierta"
+resumen: "La mecánica de fluidos, <em>cuco</em> casi para todas las ingenierías de la facultad, representa un gran desafío para los estudiantes."
 collection: teaching
-order: 1
+orden: 1
 type: "Grado"
 permalink: /teaching/2023-01-01-mecanica-de-fluidos
 venue: "Facultad de Ciencias Exactas, Físicas y Naturales, UNC"
@@ -10,8 +11,6 @@ location: "Córdoba, Argentina"
 ---
 
 Profesor Adjunto - Mecánica de los Fluidos - FCEFyN (UNC) desde 2026 (Profesor Asistente 2023-2026)
-
-# Mecánica de Fluidos
 
 La mecánica de fluidos, *cuco* casi para todas las ingenierías de la facultad, representa un gran desafío para los estudiantes: integrar conceptos complejos de fluidos y acompañarlos con una matemática que han aprendido (o eso esperamos) en años anteriores y que, muchas veces, no han continuado utilizando en otras materias.
 

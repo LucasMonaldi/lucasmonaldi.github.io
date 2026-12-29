@@ -1,0 +1,41 @@
+---
+layout: base
+title: "Publications"
+description: "Journal articles, theses and conference papers by Lucas Monaldi."
+lang: en
+permalink: /en/publications/
+traduccion: /publicaciones/
+seccion: publicaciones
+---
+
+<section class="ancho encabezado pila">
+  <h1>Publications</h1>
+  <p class="bajada">The technical record. For the main results without the equations, see <a href="{{ "/en/explosions/" | relative_url }}">Explosions</a>.</p>
+</section>
+
+<section class="ancho espaciada" style="padding-bottom: 64px">
+  <h2>Journal articles</h2>
+  {% include lista-publicaciones.html tipo="journal" clase="articulos" %}
+  <h2>Under review</h2>
+  {% include lista-publicaciones.html tipo="preprint" clase="articulos" %}
+</section>
+
+<section class="cielo banda">
+  <div class="ancho g2">
+    <div class="pila">
+      <h3>PhD thesis</h3>
+      <p>Computational modeling of external blast loads on fuel storage tanks and industrial complexes. Defended on 16 October 2026; degree pending issuance.</p>
+      <a class="ir" href="https://rdu.unc.edu.ar/items/69792c24-ac40-478f-bded-43c493a1a2b6">Read the thesis (in Spanish)</a>
+    </div>
+    <div class="pila">
+      <h3>Master’s thesis</h3>
+      <p>Master of Engineering Sciences, 2025. Approved <em>summa cum laude</em>.</p>
+      <a class="ir" href="http://hdl.handle.net/11086/560077">Read the thesis</a>
+    </div>
+  </div>
+</section>
+
+<section class="ancho banda espaciada">
+  <h2>Conference papers</h2>
+  {% include lista-publicaciones.html tipo="conference" clase="congresos" %}
+</section>

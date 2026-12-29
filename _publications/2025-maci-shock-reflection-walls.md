@@ -4,6 +4,7 @@ collection: publications
 type: conference
 permalink: /publication/conference/2025-maci-shock-reflection-walls
 date: 2025-05-12
+evento: "MACI 2025"
 venue: 'Congreso de Matemática Aplicada, Computacional e Industrial (MACI)'
 paperurl: 'https://www.researchgate.net/publication/395098853_ANALISIS_NUMERICO_DE_LA_REFLEXION_DE_ONDAS_DE_CHOQUE_EN_PAREDES_RECTAS'
 ---
@@ -19,7 +20,7 @@ This study evaluates the predictive capability of the **rhoCentralFoam** solver 
 * **Numerical Configuration:** Implemented the Kurganov, Noelle, and Petrova (KNP) scheme with a $CFL$ number of $0.5$ to ensure stability and precision in the high-gradient regions.
 * **Practical Applications:** The methodology provides a robust tool for calculating the structural load on protective barriers and evaluating safety distances in industrial explosion scenarios.
 
-![Mach Stem Interaction]({{ base_path }}/images/maci2025_caso_estudio.jpg)
+![Mach Stem Interaction](/images/maci2025_caso_estudio.jpg)
 *Figure: Case of study.*
 
 **Note:** This is a **peer-reviewed full paper** published in the congress proceedings.

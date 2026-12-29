@@ -1,0 +1,6 @@
+{%- assign lista = site.publications | where: "type", include.tipo | sort: "date" | reverse -%}
+<ul class="{{ include.clase }}">
+{%- for p in lista %}
+  <li><span class="fecha">{{ p.date | date: "%Y" }}</span><span><a href="{{ p.paperurl }}">{{ p.title }}</a><span class="donde">{% if p.evento %}{{ p.evento }}{% elsif p.type == "preprint" and page.lang == "es" %}{{ p.venue_es }}{% else %}{{ p.venue }}{% endif %} · <a href="{{ p.url | relative_url }}">{% if page.lang == "en" %}summary{% else %}resumen en inglés{% endif %}</a></span></span></li>
+{%- endfor %}
+</ul>

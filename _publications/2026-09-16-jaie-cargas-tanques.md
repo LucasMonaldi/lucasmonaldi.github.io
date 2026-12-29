@@ -4,6 +4,7 @@ collection: publications
 type: conference
 permalink: /publication/conference/2026-09-16-jaie-cargas-tanques
 date: 2026-09-16
+evento: "JAIE 2026"
 venue: '29º Jornadas Argentinas de Ingeniería Estructural (JAIE)'
 paperurl: 'https://aiearg.org.ar/wp-content/uploads/2026/10/16-TRABAJOS-JORNADAS-2026.pdf'
 ---

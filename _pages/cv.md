@@ -1,25 +1,17 @@
 ---
-layout: archive
-title: "CV - PDF"
+layout: texto
+title: "CV"
+description: "CV de Lucas Monaldi en PDF, en español e inglés."
 permalink: /cv/
-author_profile: true
 redirect_from:
   - /resume
 ---
+**Español**
 
-{% include base_path %}
+* [CV corto](/files/CV_Corto_Español.pdf)
+* [CV extendido](/files/CV_Largo_Español.pdf)
 
-## English
-* **Short CV - English:** [Download/View link]({{ base_path }}/files/CV_short_English.pdf)
+**English**
 
-* **Long CV - English:** [Download/View link]({{ base_path }}/files/CV_Extended_English.pdf)
-
-## Español
-* **CV Corto - Español:** [Descargar/Ver link]({{ base_path }}/files/CV_Corto_Español.pdf)
- 
-* **CV Extendido - Español:** [Descargar/Ver link]({{ base_path }}/files/CV_Largo_Español.pdf)
-
-
- 
-
-
+* [Short CV](/files/CV_short_English.pdf)
+* [Extended CV](/files/CV_Extended_English.pdf)

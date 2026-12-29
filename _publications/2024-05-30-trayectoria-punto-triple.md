@@ -2,6 +2,7 @@
 title: "Trayectoria del punto triple de una reflexión de onda de choque inestacionaria sobre pared recta"
 collection: publications
 type: journal
+idioma: es
 permalink: /publication/journal/2024-05-30-trayectoria-punto-triple
 excerpt: 'A numerical study on the evolution of the triple point in unsteady Mach reflections, validated against experimental and theoretical data.'
 date: 2024-05-30
@@ -24,5 +25,5 @@ We simulated a sudden energy release generating a cylindrical shock wave. As thi
 **Why it matters:**
 Predicting the triple point's height allows engineers to determine how high a structure must be to be hit by the maximum pressure zone of a blast. This paper is part of my series of validations on shock wave physics.
 
-![Triple Point Trajectory]({{ base_path }}/images/paper_trayectoria.jpg)
+![Triple Point Trajectory](/images/paper_trayectoria.jpg)
 *Figure: Triple Point trajectory in Schlieren images. The incident and reflected shock waves, the Mach stem, and the contact discontinuity are also observed.*

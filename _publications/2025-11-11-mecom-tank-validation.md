@@ -4,6 +4,7 @@ collection: publications
 type: conference
 permalink: /publication/conference/2025-11-11-mecom-tank-validation
 date: 2025-11-11
+evento: "MECOM 2025"
 venue: 'XLI Congress on Numerical Methods and their Applications (MECOM 2025)'
 paperurl: 'https://doi.org/10.70567/mc.v42.ocsid8336'
 ---
@@ -19,7 +20,7 @@ This study validates the use of the **Kurganov-Noelle-Petrova (KNP)** numerical 
 * **Methodology:** Implementation of high-resolution CFD models to replace or complement traditional empirical methods (like the TNT equivalent method) in risk assessment.
 * **Safety Engineering:** The results provide a validated computational framework for determining safety distances and designing protective measures for critical energy infrastructure.
 
-![Cases studied]({{ base_path }}/images/casos_estudiados_MECOM2025.png)
+![Cases studied](/images/casos_estudiados_MECOM2025.png)
 *Figure: Cases studied.*
 
 **Note:** This is a **peer-reviewed full paper** published in the congress proceedings.

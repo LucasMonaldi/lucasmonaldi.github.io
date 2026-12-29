@@ -4,6 +4,7 @@ collection: publications
 type: conference
 permalink: /publication/conference/2022-07-09-argencon-consideraciones-entalpia
 date: 2022-11-07
+evento: "ARGENCON 2022"
 venue: 'IEEE Biennial Congress of Argentina (ARGENCON), 2022'
 paperurl: 'https://ieeexplore.ieee.org/document/9940028/'
 ---

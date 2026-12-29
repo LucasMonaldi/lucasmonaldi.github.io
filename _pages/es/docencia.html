@@ -1,0 +1,59 @@
+---
+layout: base
+title: "Docencia"
+description: "Notas sobre lo que probamos en el aula en Mecánica de los Fluidos y Estructuras Isostáticas (UNC)."
+lang: es
+permalink: /docencia/
+traduccion: /en/teaching/
+seccion: docencia
+redirect_from:
+  - /teaching/
+---
+
+<section class="indigo banda">
+  <div class="ancho pila">
+    <h1>¿Qué queremos que los/as estudiantes aprendan?</h1>
+    <p class="bajada">Es la pregunta detrás de mis clases y no tengo una respuesta definitiva. Acá escribo sobre lo que probamos en el aula y lo que aprendemos de eso.</p>
+  </div>
+</section>
+
+<section class="ancho banda espaciada">
+  <h2>Notas</h2>
+  <div class="notas">
+  {%- assign notas = site.teaching | sort: "orden" %}
+  {%- for nota in notas %}
+    <article class="pila">
+      <h3 lang="es">{{ nota.title }}</h3>
+      <p lang="es">{{ nota.resumen }}</p>
+      <div class="enlaces"><a class="ir" href="{{ nota.url | relative_url }}" aria-label="Leer: {{ nota.title }}">Leer</a>{% if nota.coautores %}<span class="ir chico">Reflexión escrita con {{ nota.coautores }}</span>{% endif %}</div>
+    </article>
+  {%- endfor %}
+  </div>
+</section>
+
+<section class="cielo banda">
+  <div class="ancho g3">
+    <div class="pila">
+      <h3>Mecánica de los Fluidos</h3>
+      <p>Profesor Adjunto desde 2026 y Profesor Asistente desde 2023. Para estudiantes de ingeniería aeroespacial e industrial.</p>
+    </div>
+    <div class="pila">
+      <h3>Estructuras Isostáticas</h3>
+      <p>Profesor Asistente desde 2024. Para estudiantes de ingeniería mecánica, electromecánica y aeroespacial.</p>
+    </div>
+    <div class="pila">
+      <h3>Ejercicios resueltos en video</h3>
+      <p>Grabo ejercicios resueltos, un material que los alumnos siempre piden.</p>
+      <a class="ir" href="https://www.youtube.com/@LUCASMONALDI/playlists">Ver en YouTube</a>
+    </div>
+  </div>
+</section>
+
+<section class="ancho banda g2 centrada">
+  <div class="pila">
+    <h2>Estudiantes que diseñan un avión</h2>
+    <p>Un trabajo del que soy coautor cuenta un proyecto de cursado: diseñar un vehículo aéreo no tripulado para llevar carga pequeña y frágil, usando simulación para decidir entre alternativas.</p>
+    <a class="ir" href="https://doi.org/10.70567/mc.v42.ocsid8516">Leer el trabajo (2025)</a>
+  </div>
+  <figure><img src="{{ "/images/sitio/uav-estudiantes.jpg" | relative_url }}" alt="Dos diseños de aviones no tripulados: uno convencional y un ala volante" width="1205" height="275" loading="lazy"><figcaption>Las dos configuraciones que propusieron los estudiantes.</figcaption></figure>
+</section>

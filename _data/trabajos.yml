@@ -1,0 +1,26 @@
+# Trabajos profesionales (fuera de la academia), del más nuevo al más viejo.
+# Para sumar uno, copiar un bloque y completarlo en los dos idiomas.
+- fecha: "2026"
+  programa: Ansys Fluent
+  es:
+    titulo: Análisis CFD de un separador ciclónico de arena
+    detalle: Geometría, malla y simulación para evaluar la eficiencia de separación de partículas.
+  en:
+    titulo: CFD analysis of a cyclonic sand separator
+    detalle: Geometry, mesh and simulation to evaluate particle separation efficiency.
+- fecha: "2024–2025"
+  programa: Ansys Mechanical
+  es:
+    titulo: Simulación estructural para la industria nuclear
+    detalle: Geometría, simulación por elementos finitos y optimización de diseño.
+  en:
+    titulo: Structural simulation for the nuclear industry
+    detalle: Geometry, finite element simulation and design optimization.
+- fecha: "2022–2023"
+  programa: Femap
+  es:
+    titulo: Simulación estructural para la industria aeroespacial
+    detalle: Geometría, simulación por elementos finitos de componentes y optimización de diseño.
+  en:
+    titulo: Structural simulation for the aerospace industry
+    detalle: Geometry, finite element simulation of components and design optimization.
