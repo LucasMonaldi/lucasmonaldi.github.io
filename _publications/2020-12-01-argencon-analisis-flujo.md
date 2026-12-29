@@ -9,19 +9,14 @@ venue: 'IEEE Biennial Congress of Argentina (ARGENCON), 2020'
 paperurl: 'https://ieeexplore.ieee.org/document/9505368'
 ---
 
-*English title: Flow analysis around a diamond airfoil in supersonic regime using ANSYS Fluent*
+Estudio aerodinámico de un **perfil diamante** en régimen supersónico ($Ma = 2.0$). El objetivo principal fue validar el uso de herramientas de CFD comparando los resultados de **ANSYS Fluent** con los valores analíticos de la teoría de choque-expansión.
 
-Presented at **IEEE - ARGENCON 2020**.
+**Puntos principales**
 
-### Short Description
-This research presents an aerodynamic study of a **diamond-shaped airfoil** operating under supersonic conditions ($Ma = 2.0$). The primary goal was to validate the use of Computational Fluid Dynamics (CFD) tools by comparing numerical results from **ANSYS Fluent** with analytical values derived from shock-expansion theory.
+* **Validación teórica:** se analizó la formación de ondas de choque oblicuas en el borde de ataque y de abanicos de expansión de Prandtl-Meyer en la sección media.
+* **Resultados:** los coeficientes de sustentación ($C_L$) y resistencia ($C_D$) numéricos mostraron una muy buena correlación con las predicciones teóricas.
+* **Aplicación:** el trabajo sirvió de base para entender el comportamiento de superficies de control en vehículos de vuelo a alta velocidad.
 
-**Key Highlights:**
-* **Theoretical Validation:** The study analyzed the formation of oblique shock waves at the leading edge and Prandtl-Meyer expansion fans at the mid-section.
-* **Results:** We achieved an excellent correlation between the numerical Lift ($C_L$) and Drag ($C_D$) coefficients and the theoretical predictions.
-* **Practical Application:** This work served as a fundamental baseline for understanding the behavior of control surfaces in high-speed flight vehicles.
+**Nota:** trabajo completo con referato, publicado en las actas del congreso. Presentado en **IEEE ARGENCON 2020**.
 
-
-**Note:** This is a **peer-reviewed full paper** published in the congress proceedings. Conference paper presented at **IEEE - ARGENCON 2020**.
-
-**Paper available**. Please contact me if you are interested: lucas.monaldi@unc.edu.ar
+**Trabajo disponible.** Si te interesa, escribime: [lucas.monaldi@unc.edu.ar](mailto:lucas.monaldi@unc.edu.ar)

@@ -9,18 +9,17 @@ venue: 'XLI Congress on Numerical Methods and their Applications (MECOM 2025)'
 paperurl: 'https://doi.org/10.70567/mc.v42.ocsid8336'
 ---
 
-*English title: Validation of the rhoCentralFoam solver for predicting loads on fuel storage tanks from explosions*
+El trabajo valida el uso del esquema numérico de **Kurganov-Noelle-Petrova (KNP)**, dentro del solver **rhoCentralFoam** (OpenFOAM), para simular ondas expansivas y su interacción con tanques de almacenamiento industriales. El modelo usa un enfoque simplificado de liberación instantánea de energía para predecir las cargas de presión que podrían provocar una falla estructural.
 
-### Project Overview
-This study validates the use of the **Kurganov-Noelle-Petrova (KNP)** numerical scheme within the **rhoCentralFoam** solver (OpenFOAM) for simulating blast waves and their interaction with industrial storage tanks. The model employs a simplified "instantaneous energy release" approach to predict the pressure loads that could lead to structural failure.
+**Puntos principales**
 
-**Key Highlights:**
-* **Industrial Application:** The research is focused on the safety of fuel storage facilities, specifically analyzing how blast overpressure ($P_{so}$) impacts cylindrical tank geometries.
-* **Solver Validation:** Verification of the solver's ability to capture complex wave phenomena such as Mach stem formation and pressure reflections on curved surfaces.
-* **Methodology:** Implementation of high-resolution CFD models to replace or complement traditional empirical methods (like the TNT equivalent method) in risk assessment.
-* **Safety Engineering:** The results provide a validated computational framework for determining safety distances and designing protective measures for critical energy infrastructure.
+* **Aplicación industrial:** se centra en la seguridad de instalaciones de almacenamiento de combustible y analiza cómo la sobrepresión ($P_{so}$) afecta a tanques cilíndricos.
+* **Validación del solver:** se verificó su capacidad para capturar fenómenos complejos, como la formación del tallo de Mach y las reflexiones de presión en superficies curvas.
+* **Metodología:** se usaron modelos CFD de alta resolución para reemplazar o complementar métodos empíricos tradicionales, como el de TNT equivalente, en la evaluación de riesgo.
+* **Ingeniería de seguridad:** los resultados aportan un marco computacional validado para determinar distancias de seguridad y diseñar medidas de protección en infraestructura energética crítica.
 
-![Cases studied](/images/casos_estudiados_MECOM2025.png)
-*Figure: Cases studied.*
+![Casos estudiados](/images/casos_estudiados_MECOM2025.png)
 
-**Note:** This is a **peer-reviewed full paper** published in the congress proceedings.
+*Figura: casos estudiados.*
+
+**Nota:** trabajo completo con referato, publicado en las actas del congreso.

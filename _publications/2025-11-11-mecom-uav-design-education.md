@@ -9,18 +9,17 @@ venue: 'XLI Congress on Numerical Methods and their Applications (MECOM 2025)'
 paperurl: 'https://doi.org/10.70567/mc.v42.ocsid8516'
 ---
 
-*English title: Experiences in the use of numerical methods and simulation for the design of an unmanned aerial vehicle in educational instances*
+El trabajo describe la aplicación de metodologías de ingeniería de sistemas al diseño de un vehículo aéreo no tripulado (UAV) para transportar carga pequeña y frágil, en un entorno universitario. Se centra en integrar métodos numéricos y simulaciones en las etapas de diseño conceptual, preliminar y de detalle.
 
-### Project Overview
-This paper describes the application of systems engineering methodologies to the design of an Unmanned Aerial Vehicle (UAV) for delivering small and fragile cargo within a university setting. The research focuses on integrating numerical methods and simulations throughout the conceptual, preliminary, and detailed design phases.
+**Puntos principales**
 
-**Key Highlights:**
-* **Educational Innovation:** Implementation of Project-Based Learning (PBL) in advanced engineering courses, focusing on the real-world challenges of aeronautical design.
-* **Systems Engineering:** Application of AS9100 and NADCAP standards to the iterative design process, covering components like wings, fuselage, and systems integration.
-* **Numerical Tools:** Use of simulation and numerical analysis as primary decision-making tools to resolve engineering trade-offs and technical uncertainties.
-* **Methodology:** Detailed breakdown of the design cycle, from initial mission requirements and cargo constraints to final engineering solutions.
+* **Innovación educativa:** aprendizaje basado en proyectos (ABP) en materias avanzadas de ingeniería, con foco en los desafíos reales del diseño aeronáutico.
+* **Ingeniería de sistemas:** aplicación de las normas AS9100 y NADCAP al proceso iterativo de diseño, que abarca componentes como alas y fuselaje, y la integración de sistemas.
+* **Herramientas numéricas:** la simulación y el análisis numérico se usaron como herramientas principales para decidir entre alternativas y resolver incertidumbres técnicas.
+* **Metodología:** se detalla el ciclo de diseño, desde los requisitos iniciales de la misión y las restricciones de la carga hasta las soluciones finales de ingeniería.
 
-![Cases studied](/images/mecom2025_Configuraciones_page.jpg)
-*Figure: Configurations proposed by the students.*
+![Configuraciones propuestas por los estudiantes](/images/mecom2025_Configuraciones_page.jpg)
 
-**Note:** This is a **peer-reviewed full paper** published in the congress proceedings.
+*Figura: configuraciones propuestas por los estudiantes.*
+
+**Nota:** trabajo completo con referato, publicado en las actas del congreso.

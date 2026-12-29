@@ -9,6 +9,4 @@ venue: 'IEEE Biennial Congress of Argentina (ARGENCON), 2022'
 paperurl: 'https://ieeexplore.ieee.org/document/9908044'
 ---
 
-*English title: OpenFOAM simulation of shock wave reflection on curved solid surfaces*
-
-Presented at ARGENCON 2022. This work explores the numerical validation of shock reflections using the KNP scheme.
+Presentado en ARGENCON 2022. El trabajo explora la validación numérica de reflexiones de ondas de choque con el esquema KNP.

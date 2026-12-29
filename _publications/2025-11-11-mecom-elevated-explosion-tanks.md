@@ -9,18 +9,17 @@ venue: 'XLI Congress on Numerical Methods and their Applications (MECOM 2025)'
 paperurl: 'https://doi.org/10.70567/mc.v42.ocsid8335'
 ---
 
-*English title: Elevated explosion simulations on fuel storage tanks using OpenFOAM*
+Los tanques de almacenamiento atmosféricos son activos críticos y vulnerables de la industria petrolera. Este trabajo investiga la interacción entre ondas expansivas y tanques cilíndricos, en particular cómo la **altura de la detonación** influye en la distribución de sobrepresión y en las cargas sobre la estructura.
 
-### Project Overview
-Atmospheric storage tanks are critical and vulnerable assets in the oil industry. This research investigates the interaction between blast waves and cylindrical tanks, specifically focusing on how the **detonation height** influences the resulting overpressure distribution and structural loading.
+**Puntos principales**
 
-**Key Highlights:**
-* **Height of Burst (HOB) Effects:** Analysis of how the reflection patterns (Regular vs. Mach reflection) change on the tank surface as the explosion source is elevated.
-* **Industrial Risk Assessment:** The study addresses the structural vulnerability of tanks to off-site explosions, providing data to improve safety distances and protective barrier designs.
-* **Numerical Modeling:** Simulations conducted using **OpenFOAM** with the **rhoCentralFoam** solver, capturing the complex diffraction and reflection phenomena around the curved geometry of the tanks.
-* **Process Safety:** Contributes to the field of "Process Safety and Environmental Protection" by offering a validated computational approach to replace or enhance traditional empirical safety models.
+* **Efecto de la altura de explosión (HOB):** se analizó cómo cambian los patrones de reflexión (regular o de Mach) sobre la superficie del tanque a medida que se eleva la fuente.
+* **Evaluación de riesgo industrial:** se aborda la vulnerabilidad estructural de los tanques ante explosiones externas, con datos para mejorar las distancias de seguridad y el diseño de barreras de protección.
+* **Modelado numérico:** las simulaciones se hicieron con el solver **rhoCentralFoam** de **OpenFOAM** y capturan la difracción y la reflexión alrededor de la geometría curva de los tanques.
+* **Seguridad de procesos:** se ofrece un enfoque computacional validado para reemplazar o complementar los modelos empíricos tradicionales de seguridad.
 
-![Boundary Conditions](/images/mecom2025_Boundary_Conditions.jpg)
-*Figure: Boundary conditions in the computational domain and wave structures at t=39 ms for an initial explosion at a height of 7.2 m above the ground.*
+![Condiciones de borde y estructura de ondas en el dominio](/images/mecom2025_Boundary_Conditions.jpg)
 
-**Note:** This is a **peer-reviewed full paper** published in the congress proceedings.
+*Figura: condiciones de borde en el dominio computacional y estructura de ondas a t=39 ms para una explosión inicial a 7,2 m del suelo.*
+
+**Nota:** trabajo completo con referato, publicado en las actas del congreso.

@@ -1,20 +1,27 @@
 {%- assign lang = page.lang | default: "es" -%}
 {%- if lang == "en" %}{% assign inicio = "/en/" %}{% else %}{% assign inicio = "/" %}{% endif -%}
+{%- assign traduccion = page.traduccion -%}
+{%- assign titulo_pagina = page.title -%}
+{%- if page.collection contains "publications" -%}
+  {%- assign archivo = page.path | split: "/" | last -%}
+  {%- if lang == "en" %}{% assign otras = site.publications %}{% else %}{% assign otras = site.publications_en %}{% endif -%}
+  {%- for d in otras %}{% assign a = d.path | split: "/" | last %}{% if a == archivo %}{% assign traduccion = d.url %}{% if lang == "en" %}{% assign titulo_pagina = d.title %}{% endif %}{% endif %}{% endfor -%}
+{%- endif -%}
 <!doctype html>
 <html lang="{{ lang }}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-{%- capture titulo %}{% if page.url == inicio %}{{ site.title }}{% else %}{{ page.title | strip_html }} | {{ site.title }}{% endif %}{% endcapture %}
-{%- if lang == "en" %}{% assign descripcion = page.description | default: page.excerpt | default: site.description_en %}{% else %}{% assign descripcion = page.description | default: site.description %}{% endif %}
+{%- capture titulo %}{% if page.url == inicio %}{{ site.title }}{% else %}{{ titulo_pagina | strip_html }} | {{ site.title }}{% endif %}{% endcapture %}
+{%- if lang == "en" %}{% assign descripcion = page.description | default: page.excerpt | default: site.description_en %}{% else %}{% assign descripcion = page.description | default: page.excerpt | default: site.description %}{% endif %}
 {%- assign descripcion = descripcion | markdownify | strip_html | strip_newlines | truncate: 200 %}
 <title>{{ titulo }}</title>
 <meta name="description" content="{{ descripcion | escape }}">
 <link rel="canonical" href="{{ page.url | absolute_url }}">
-{%- if page.traduccion and page.collection == nil %}
+{%- if traduccion and page.collection != "teaching" %}
 <link rel="alternate" hreflang="{{ lang }}" href="{{ page.url | absolute_url }}">
-<link rel="alternate" hreflang="{% if lang == 'en' %}es{% else %}en{% endif %}" href="{{ page.traduccion | absolute_url }}">
-<link rel="alternate" hreflang="x-default" href="{% if lang == 'en' %}{{ page.traduccion | absolute_url }}{% else %}{{ page.url | absolute_url }}{% endif %}">
+<link rel="alternate" hreflang="{% if lang == 'en' %}es{% else %}en{% endif %}" href="{{ traduccion | absolute_url }}">
+<link rel="alternate" hreflang="x-default" href="{% if lang == 'en' %}{{ traduccion | absolute_url }}{% else %}{{ page.url | absolute_url }}{% endif %}">
 {%- endif %}
 <meta property="og:title" content="{{ titulo | escape }}">
 <meta property="og:description" content="{{ descripcion | escape }}">
@@ -28,7 +35,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap">
 <link rel="stylesheet" href="{{ '/assets/css/sitio.css' | relative_url }}">
-{%- if page.collection == "publications" and content contains "$" %}
+{%- if page.collection contains "publications" and content contains "$" %}
 <script>window.MathJax = {tex: {inlineMath: [["$", "$"]]}};</script>
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 {%- endif %}
@@ -41,11 +48,11 @@
     {%- for item in site.data.navegacion[lang] %}
     <a href="{{ item.url | relative_url }}"{% if page.seccion == item.seccion %} aria-current="page"{% endif %}>{{ item.titulo }}</a>
     {%- endfor %}
-    {%- if page.traduccion %}
+    {%- if traduccion %}
     {%- if lang == "en" %}
-    <a class="idioma" lang="es" hreflang="es" aria-label="Versión en español" href="{{ page.traduccion | relative_url }}">ES</a>
+    <a class="idioma" lang="es" hreflang="es" aria-label="Versión en español" href="{{ traduccion | relative_url }}">ES</a>
     {%- else %}
-    <a class="idioma" lang="en" hreflang="en" aria-label="English version" href="{{ page.traduccion | relative_url }}">EN</a>
+    <a class="idioma" lang="en" hreflang="en" aria-label="English version" href="{{ traduccion | relative_url }}">EN</a>
     {%- endif %}
     {%- endif %}
   </nav>

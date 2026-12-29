@@ -9,15 +9,12 @@ venue: 'XXXIX Congress on Numerical Methods and their Applications - Argentina'
 paperurl: 'https://amcaonline.org.ar/ojs/index.php/mc/article/view/6565'
 ---
 
-*English title: Effect of viscosity on the reflection of cylindrical shock waves over straight walls using OpenFOAM*
+Muchos estudios de ondas expansivas usan aproximaciones no viscosas (Euler), pero en las aplicaciones reales hay efectos viscosos que pueden alterar la estructura del choque. Este trabajo compara modelos no viscosos y viscosos (Navier-Stokes) para determinar cómo influye la viscosidad en la evolución de reflexiones inestacionarias.
 
-### Project Overview
-While many blast wave studies rely on inviscid (Euler) approximations, real-world applications involve viscous effects that can alter the shock structure. This paper presents a comparative study between inviscid and viscous (Navier-Stokes) models to determine how physical viscosity impacts the evolution of unsteady shock reflections.
+**Puntos principales**
 
-**Key Highlights:**
-* **Inviscid vs. Viscous Modeling:** Comparative analysis using the Euler equations against the Navier-Stokes equations to identify deviations in pressure peaks and shock positions.
-* **OpenFOAM Implementation:** Use of the **rhoCentralFoam** solver, focusing on the resolution requirements to capture viscous scales ($y^+$) while maintaining stability with the KNP scheme.
-* **Impact on Triple Point:** Numerical evidence showing that viscosity ($\mu$) influences the trajectory and the "roll-up" effect of the contact surface behind the triple point.
+* **Modelos no viscoso y viscoso:** se compararon las ecuaciones de Euler y las de Navier-Stokes para identificar diferencias en los picos de presión y en la posición de los choques.
+* **Implementación en OpenFOAM:** se usó el solver **rhoCentralFoam**, con atención a la resolución necesaria para capturar las escalas viscosas ($y^+$) sin perder estabilidad con el esquema KNP.
+* **Efecto sobre el punto triple:** los resultados numéricos muestran que la viscosidad ($\mu$) influye en la trayectoria y en el enrollamiento (*roll-up*) de la superficie de contacto detrás del punto triple.
 
-
-**Note:** This is a **peer-reviewed full paper** published in the congress proceedings.
+**Nota:** trabajo completo con referato, publicado en las actas del congreso.

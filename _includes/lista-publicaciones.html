@@ -1,6 +1,8 @@
 {%- assign lista = site.publications | where: "type", include.tipo | sort: "date" | reverse -%}
 <ul class="{{ include.clase }}">
 {%- for p in lista %}
-  <li><span class="fecha">{{ p.date | date: "%Y" }}</span><span><a href="{{ p.paperurl }}">{{ p.title }}</a><span class="donde">{% if p.evento %}{{ p.evento }}{% elsif p.type == "preprint" and page.lang == "es" %}{{ p.venue_es }}{% else %}{{ p.venue }}{% endif %} · <a href="{{ p.url | relative_url }}">{% if page.lang == "en" %}summary{% else %}resumen en inglés{% endif %}</a></span></span></li>
+{%- assign resumen = p.url %}
+{%- if page.lang == "en" %}{% assign archivo = p.path | split: "/" | last %}{% for d in site.publications_en %}{% assign a = d.path | split: "/" | last %}{% if a == archivo %}{% assign resumen = d.url %}{% endif %}{% endfor %}{% endif %}
+  <li><span class="fecha">{{ p.date | date: "%Y" }}</span><span><a href="{{ p.paperurl }}">{{ p.title }}</a><span class="donde">{% if p.evento %}{{ p.evento }}{% elsif p.type == "preprint" and page.lang == "es" %}{{ p.venue_es }}{% else %}{{ p.venue }}{% endif %} · <a href="{{ resumen | relative_url }}">{% if page.lang == "en" %}summary{% else %}resumen{% endif %}</a></span></span></li>
 {%- endfor %}
 </ul>

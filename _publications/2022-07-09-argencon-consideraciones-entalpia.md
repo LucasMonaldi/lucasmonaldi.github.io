@@ -9,17 +9,15 @@ venue: 'IEEE Biennial Congress of Argentina (ARGENCON), 2022'
 paperurl: 'https://ieeexplore.ieee.org/document/9940028/'
 ---
 
-*English title: Considerations on enthalpy variation in steady and unsteady gas dynamics*
+El trabajo estudia la evolución de la entalpía de estancamiento ($h_0$) en flujos isentrópicos de gases. Es sabido que $h_0$ se mantiene constante en flujos estacionarios; acá se deducen y verifican expresiones para su variación en flujos inestacionarios, es decir, que dependen del tiempo.
 
-### Project Overview
-This research explores the evolution of stagnation enthalpy ($h_0$) in isentropic gas flows. While it is a well-known principle that $h_0$ remains constant in steady flows, this work derives and verifies expressions for its variation in unsteady (time-dependent) regimes.
+**Puntos principales**
 
-**Key Highlights:**
-* **Theoretical Derivation:** Development of mathematical expressions to describe how stagnation enthalpy fluctuates when the flow field changes over time.
-* **Numerical Verification:** Use of **OpenFOAM** to solve the Euler equations and validate the theoretical findings through high-fidelity simulations.
-* **Key Result:** The numerical results accurately confirm that in unsteady flows, the local change in pressure over time ($\partial p / \partial t$) is the primary driver of stagnation enthalpy variation.
-* **Solver Accuracy:** Demonstrated the capability of the KNP scheme within OpenFOAM to track thermodynamic properties in complex, time-dependent scenarios.
+* **Deducción teórica:** se desarrollaron expresiones matemáticas que describen cómo varía la entalpía de estancamiento cuando el campo de flujo cambia en el tiempo.
+* **Verificación numérica:** se resolvieron las ecuaciones de Euler con **OpenFOAM** para validar los resultados teóricos.
+* **Resultado principal:** las simulaciones confirman que, en flujos inestacionarios, el cambio local de la presión en el tiempo ($\partial p / \partial t$) es la causa principal de la variación de la entalpía de estancamiento.
+* **Precisión del solver:** el esquema KNP de OpenFOAM pudo seguir las propiedades termodinámicas en casos complejos y dependientes del tiempo.
 
-**Note:** This is a **peer-reviewed full paper** published in the congress proceedings.
+**Nota:** trabajo completo con referato, publicado en las actas del congreso.
 
-**Paper available**. Please contact me if you are interested: lucas.monaldi@unc.edu.ar
+**Trabajo disponible.** Si te interesa, escribime: [lucas.monaldi@unc.edu.ar](mailto:lucas.monaldi@unc.edu.ar)

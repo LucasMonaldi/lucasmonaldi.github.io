@@ -9,17 +9,13 @@ venue: 'Congreso de Matemática Aplicada, Computacional e Industrial (MACI)'
 paperurl: 'https://www.researchgate.net/publication/373482491_Estudio_numerico_sobre_la_reflexion_de_ondas_de_choque_inestacionarias_en_configuraciones_tridimensionales'
 ---
 
-*English title: Numerical study on unsteady shock wave reflection in three-dimensional configurations*
+Muchos estudios de reflexión de ondas de choque se limitan a modelos simplificados en 2D, pero las explosiones reales son tridimensionales. Este trabajo estudia numéricamente una onda de choque esférica, de velocidad variable, que se refleja sobre una superficie sólida en un dominio 3D.
 
-### Project Overview
-While many shock reflection studies are limited to 2D simplified models, real-world explosions are inherently three-dimensional. This paper presents a numerical investigation of a spherical shock wave, traveling at variable velocity, reflecting off a solid surface in a 3D domain.
+**Puntos principales**
 
-**Key Highlights:**
-* **3D Numerical Simulation:** Performed using the **rhoCentralFoam** solver within the **OpenFOAM** library, solving the Euler equations for compressible flow.
-* **Algorithm:** Implementation of the second-order Kurganov, Noelle, and Petrova (KNP) central-upwind scheme to ensure high-resolution capture of the shock front.
-* **Validation:** The 3D numerical results were validated against experimental data and pseudo-analytical models, showing that the simulation accurately captures the transition stages of the reflection process.
-* **Physics of Spherical Shocks:** Analysis of how the spherical expansion affects the overpressure and the triple point trajectory compared to 2D approximations.
+* **Simulación 3D:** se resolvieron las ecuaciones de Euler para flujo compresible con el solver **rhoCentralFoam** de **OpenFOAM**.
+* **Algoritmo:** se usó el esquema central-upwind de segundo orden de Kurganov, Noelle y Petrova (KNP) para capturar el frente de choque con alta resolución.
+* **Validación:** los resultados se compararon con datos experimentales y modelos pseudoanalíticos, y muestran que la simulación captura con precisión las etapas de transición de la reflexión.
+* **Física de los choques esféricos:** se analizó cómo la expansión esférica afecta la sobrepresión y la trayectoria del punto triple respecto de las aproximaciones 2D.
 
-
-
-**Note:** This is a **peer-reviewed full paper** published in the congress proceedings.
+**Nota:** trabajo completo con referato, publicado en las actas del congreso.

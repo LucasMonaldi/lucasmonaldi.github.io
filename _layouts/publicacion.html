@@ -1,14 +1,25 @@
 ---
 layout: base
 ---
-{%- assign titulo_en_espanol = false %}{% if page.type == "conference" or page.idioma == "es" %}{% assign titulo_en_espanol = true %}{% endif -%}
+{%- comment -%}
+Los datos (título, revista, enlace, cita) están solo en _publications/.
+La versión en inglés, en _publications_en/, tiene el mismo nombre de archivo y solo el resumen.
+{%- endcomment -%}
+{%- assign archivo = page.path | split: "/" | last -%}
+{%- assign p = page -%}
+{%- if page.lang == "en" -%}
+  {%- for d in site.publications -%}{%- assign a = d.path | split: "/" | last -%}{%- if a == archivo -%}{%- assign p = d -%}{%- endif -%}{%- endfor -%}
+{%- endif -%}
+{%- if p.type == "conference" or p.idioma == "es" %}{% assign idioma_titulo = "es" %}{% else %}{% assign idioma_titulo = "en" %}{% endif %}
 <article class="lectura">
+{%- if page.lang == "en" %}
+<p><a class="ir" href="{{ '/en/publications/' | relative_url }}">Back to publications</a></p>
+{%- else %}
 <p><a class="ir" href="{{ '/publicaciones/' | relative_url }}">Volver a publicaciones</a></p>
-<h1 lang="{% if titulo_en_espanol %}es{% else %}en{% endif %}">{{ page.title }}</h1>
-<p class="chico">{{ page.venue_es | default: page.venue }}, {{ page.date | date: "%Y" }}. Resumen en inglés.</p>
-{% if page.paperurl %}<p><a class="boton rojo" href="{{ page.paperurl }}">{% if page.type == "preprint" %}Leer el preprint{% else %}Ir al trabajo{% endif %}</a></p>{% endif %}
-<div class="resumen" lang="en">
+{%- endif %}
+<h1 lang="{{ idioma_titulo }}">{{ p.title }}</h1>
+<p class="chico">{% if page.lang == "es" and p.venue_es %}{{ p.venue_es }}{% else %}{{ p.venue }}{% endif %}{% assign anio = p.date | date: "%Y" %}{% unless p.venue contains anio %}, {{ anio }}{% endunless %}</p>
+{% if p.paperurl %}<p><a class="boton rojo" href="{{ p.paperurl }}">{% if p.type == "preprint" %}{% if page.lang == "en" %}Read the preprint{% else %}Leer el preprint{% endif %}{% else %}{% if page.lang == "en" %}Go to the paper{% else %}Ir al trabajo{% endif %}{% endif %}</a></p>{% endif %}
 {{ content }}
-</div>
-{% if page.citation %}<p class="cita"><strong>Cita.</strong> {{ page.citation }}</p>{% endif %}
+{% if p.citation %}<p class="cita"><strong>{% if page.lang == "en" %}Citation{% else %}Cita{% endif %}.</strong> {{ p.citation }}</p>{% endif %}
 </article>
