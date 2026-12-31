@@ -74,8 +74,9 @@ footer .chico { color: #c9cde0; }
 .presentacion h1 { flex: 1 1 540px; }
 .presentacion .pila { flex: 1 1 340px; }
 .botones { display: flex; flex-wrap: wrap; gap: 12px; }
-.portada { width: 100%; min-height: 200px; max-height: 620px; object-fit: cover; object-position: 0 100%; }
+.portada { width: 100%; max-width: 1200px; margin-inline: auto; }
 .portada-pie { padding-block: 16px 20px; font-size: 15px; line-height: 1.5; }
+.presentacion-personal { display: grid; gap: clamp(40px, 5vw, 64px); }
 .puerta { border-top: 3px solid var(--tinta); padding-top: 18px; }
 .puerta h2 { font-size: 24px; letter-spacing: 0; }
 .sobre-mi { display: flex; flex-wrap: wrap; align-items: center; gap: 32px 64px; }
